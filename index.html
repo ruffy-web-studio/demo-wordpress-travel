@@ -1,1157 +1,759 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="description" content="WanderLust Travels — demo travel agency website with destinations, tour packages and online trip booking." />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="WanderLust Travels — handcrafted tours from Islamabad to Hunza, Skardu, Dubai, Maldives, Istanbul and Bangkok. Small groups, honest prices, and a travel expert with you from planning to homecoming.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="WanderLust Travels — Tours, Holidays & Trip Booking">
-<meta property="og:description" content="From the peaks of Hunza to the beaches of the Maldives, WanderLust Travels plans your flights, hotels and tours in one simple booking.">
-<meta property="og:image" content="https://picsum.photos/seed/travel-hero-1/1200/630">
+<meta property="og:title" content="WanderLust Travels — Tours, Honeymoons & Group Trips">
+<meta property="og:description" content="From Hunza's valleys to the Maldives' beaches — handcrafted tours with small groups, honest prices and 24/7 on-trip support.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1600&q=80">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="WanderLust Travels — Tours, Holidays & Trip Booking">
-<meta name="twitter:description" content="From the peaks of Hunza to the beaches of the Maldives, WanderLust Travels plans your flights, hotels and tours in one simple booking.">
-
-<link rel="icon" href="data:," />
-<title>WanderLust Travels — Tours, Holidays &amp; Trip Booking</title>
+<meta name="twitter:title" content="WanderLust Travels — Tours, Honeymoons & Group Trips">
+<meta name="twitter:description" content="From Hunza's valleys to the Maldives' beaches — handcrafted tours with small groups, honest prices and 24/7 on-trip support.">
+<link rel="icon" href="data:,">
+<title>WanderLust Travels — Tours, Honeymoons &amp; Group Trips from Islamabad</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --sky:#0ea5e9; --sky-deep:#0369a1; --sky-soft:#e0f2fe;
-    --orange:#f97316; --orange-deep:#ea580c; --sun:#fbbf24;
-    --teal:#0d9488; --teal-deep:#115e59;
-    --ink:#0b2536; --muted:#52707f; --bg:#f4fbff; --surface:#ffffff;
-    --line:#d7ecf5; --shadow:0 18px 45px rgba(3,105,161,.14);
-    --radius:22px;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --ink:#eaf6fc; --muted:#a9c6d4; --bg:#071c29; --surface:#0c2b3d; --line:#17455e; --sky-soft:#0e3a52; --shadow:0 18px 45px rgba(0,0,0,.35); }
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth; scroll-padding-top:96px}
-  body{margin:0; font-family:"Public Sans",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)); overflow-x:hidden}
-  h1,h2,h3,.display{font-family:"Bricolage Grotesque","Public Sans",sans-serif; line-height:1.05; margin:0; letter-spacing:-.01em}
-  p{margin:0}
-  a{color:inherit}
-  button,input,select{font:inherit; min-height:44px}
-  button{cursor:pointer}
-  .wrap{width:min(1180px,100% - 40px); margin-inline:auto}
-  .btn{display:inline-flex; align-items:center; justify-content:center; gap:9px; border:0; border-radius:999px; padding:13px 24px; font-weight:800; text-decoration:none; transition:transform .18s ease, box-shadow .18s ease, background .18s ease; min-height:48px}
-  .btn:hover{transform:translateY(-2px)}
-  .btn-orange{background:linear-gradient(135deg,var(--orange),#fb923c); color:#fff; box-shadow:0 12px 26px rgba(249,115,22,.35)}
-  .btn-orange:hover{box-shadow:0 16px 32px rgba(249,115,22,.45)}
-  .btn-teal{background:var(--teal); color:#fff; box-shadow:0 12px 26px rgba(13,148,136,.3)}
-  .btn-ghost{background:rgba(255,255,255,.16); color:#fff; border:1.5px solid rgba(255,255,255,.55); backdrop-filter:blur(6px)}
-  .btn-outline{background:var(--surface); color:var(--sky-deep); border:2px solid var(--sky)}
-  @media (prefers-color-scheme: dark){ .btn-outline{color:#7dd3fc} }
-  .eyebrow{display:inline-flex; align-items:center; gap:8px; font-weight:800; font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--orange-deep)}
-  .eyebrow::before{content:""; width:28px; height:3px; border-radius:3px; background:var(--orange)}
-  .section{padding:84px 0}
-  .section-head{max-width:680px; margin-bottom:38px}
-  .section-head h2{font-size:clamp(2rem,4.6vw,3.1rem); font-weight:800; margin:12px 0 12px}
-  .section-head p{color:var(--muted); font-size:1.05rem}
-  .section-head.center{margin-inline:auto; text-align:center}
-  .section-head.center .eyebrow::after{content:""; width:28px; height:3px; border-radius:3px; background:var(--orange)}
-
-  /* ---------- top bar + header ---------- */
-  .topbar{background:var(--teal-deep); color:#ccfbf1; font-size:.85rem; font-weight:600}
-  .topbar .wrap{display:flex; justify-content:space-between; gap:16px; padding:8px 0; flex-wrap:wrap}
-  .topbar span{display:inline-flex; align-items:center; gap:7px}
-  .topbar svg{flex:none}
-  header.site{position:sticky; top:0; z-index:60; background:color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter:blur(12px); border-bottom:1px solid var(--line)}
-  .nav{display:flex; align-items:center; gap:26px; padding:14px 0}
-  .logo{display:flex; align-items:center; gap:11px; text-decoration:none; margin-right:auto}
-  .logo-mark{width:46px; height:46px; border-radius:14px; background:linear-gradient(140deg,var(--sky),var(--teal)); display:grid; place-items:center; box-shadow:0 10px 22px rgba(14,165,233,.35); flex:none}
-  .logo-name{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:1.32rem; line-height:1}
-  .logo-name em{font-style:normal; color:var(--orange)}
-  .logo-sub{display:block; font-family:"Public Sans",sans-serif; font-size:.66rem; font-weight:800; letter-spacing:.32em; text-transform:uppercase; color:var(--muted); margin-top:3px}
-  .menu{display:flex; gap:4px; list-style:none; margin:0; padding:0}
-  .menu a{display:block; padding:11px 14px; border-radius:999px; text-decoration:none; font-weight:700; color:var(--ink)}
-  .menu a:hover{background:var(--sky-soft); color:var(--sky-deep)}
-  @media (prefers-color-scheme: dark){ .menu a:hover{color:#7dd3fc} }
-  .nav-cta{padding:11px 20px; min-height:44px}
-  .burger{display:none; width:46px; height:46px; border-radius:12px; border:1.5px solid var(--line); background:var(--surface); place-items:center}
-  .burger span{display:block; width:20px; height:2.5px; background:var(--ink); border-radius:3px; margin:2.5px auto; transition:.25s}
-  .mobile-menu{display:none; padding:6px 0 18px}
-  .mobile-menu a{display:block; padding:13px 6px; font-weight:700; text-decoration:none; border-bottom:1px solid var(--line)}
-  .mobile-menu.open{display:block}
-
-  /* ---------- hero ---------- */
-  .hero{position:relative; color:#fff; overflow:hidden;
-    background:
-      radial-gradient(700px 380px at 88% -10%, rgba(251,191,36,.55), transparent 60%),
-      radial-gradient(800px 500px at -10% 110%, rgba(13,148,136,.65), transparent 60%),
-      linear-gradient(155deg,#0284c7 0%, #0ea5e9 42%, #14b8a6 100%)}
-  .hero-inner{position:relative; z-index:2; padding:78px 0 150px; max-width:760px}
-  .hero-badge{display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.45); padding:7px 15px; border-radius:999px; font-weight:700; font-size:.85rem; backdrop-filter:blur(6px)}
-  .hero h1{font-size:clamp(2.7rem,7vw,4.9rem); font-weight:800; margin:22px 0 18px}
-  .hero h1 .hl{color:#fde68a; position:relative; white-space:nowrap}
-  .hero p.lead{font-size:clamp(1.05rem,2.4vw,1.25rem); color:#e0f2fe; max-width:600px}
-  .hero-stats{display:flex; gap:34px; flex-wrap:wrap; margin-top:34px}
-  .hero-stats b{display:block; font-family:"Bricolage Grotesque",sans-serif; font-size:1.7rem; line-height:1}
-  .hero-stats span{font-size:.85rem; color:#bae6fd; font-weight:600}
-  .hero-art{position:absolute; right:-40px; bottom:70px; width:min(560px,58vw); z-index:1; opacity:.95; pointer-events:none}
-  .flight-path{position:absolute; inset:0; z-index:1; pointer-events:none}
-  .wave{position:absolute; left:0; right:0; bottom:-1px; z-index:2; display:block; width:100%; height:90px}
-  .wave path{fill:var(--bg)}
-
-  /* search strip */
-  .search-strip{position:relative; z-index:5; margin-top:-104px}
-  .search-card{background:var(--surface); border-radius:var(--radius); box-shadow:var(--shadow); padding:22px; border:1px solid var(--line)}
-  .search-tabs{display:flex; gap:8px; margin-bottom:18px; flex-wrap:wrap}
-  .search-tabs button{border:1.5px solid var(--line); background:var(--surface); color:var(--muted); font-weight:800; padding:9px 18px; border-radius:999px; min-height:42px}
-  .search-tabs button.active{background:var(--sky); border-color:var(--sky); color:#fff}
-  .search-grid{display:grid; grid-template-columns:1.5fr 1fr 1fr auto; gap:14px; align-items:end}
-  .field label{display:block; font-size:.78rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:7px}
-  .field input,.field select{width:100%; border:1.5px solid var(--line); border-radius:14px; padding:12px 14px; background:var(--surface); color:var(--ink); font-weight:600}
-  .field input:focus,.field select:focus{outline:3px solid rgba(14,165,233,.35); border-color:var(--sky)}
-  .search-note{margin-top:14px; font-size:.92rem; color:var(--teal-deep); font-weight:700; min-height:1.4em}
-  @media (prefers-color-scheme: dark){ .search-note{color:#5eead4} }
-
-  /* trust strip */
-  .trust{padding:44px 0 6px}
-  .trust-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:18px}
-  .trust-item{display:flex; gap:14px; align-items:flex-start; background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:18px}
-  .trust-icon{width:46px; height:46px; flex:none; border-radius:14px; display:grid; place-items:center; color:#fff}
-  .trust-item b{display:block; font-size:.98rem}
-  .trust-item span{color:var(--muted); font-size:.88rem; line-height:1.45; display:block}
-
-  /* ---------- destinations ---------- */
-  .filters{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:30px}
-  .filters button{border:2px solid var(--line); background:var(--surface); color:var(--ink); font-weight:800; padding:10px 22px; border-radius:999px; min-height:46px; transition:.18s}
-  .filters button:hover{border-color:var(--sky)}
-  .filters button.active{background:linear-gradient(135deg,var(--orange),#fb923c); border-color:transparent; color:#fff; box-shadow:0 10px 22px rgba(249,115,22,.35)}
-  .dest-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px}
-  .dest-card{background:var(--surface); border-radius:var(--radius); overflow:hidden; border:1px solid var(--line); box-shadow:0 10px 30px rgba(3,105,161,.08); transition:transform .22s ease, box-shadow .22s ease; display:flex; flex-direction:column}
-  .dest-card:hover{transform:translateY(-6px); box-shadow:var(--shadow)}
-  .dest-card.hide{display:none}
-  .dest-scene{position:relative; height:190px; overflow:hidden}
-  .dest-scene svg{position:absolute; inset:0; width:100%; height:100%}
-  .dest-tag{position:absolute; top:14px; left:14px; z-index:2; background:rgba(255,255,255,.92); color:var(--sky-deep); font-size:.72rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; padding:6px 12px; border-radius:999px}
-  .dest-rating{position:absolute; top:14px; right:14px; z-index:2; background:rgba(11,37,54,.55); color:#fff; font-weight:800; font-size:.85rem; padding:6px 11px; border-radius:999px; display:inline-flex; gap:5px; align-items:center; backdrop-filter:blur(4px)}
-  .dest-body{padding:20px 22px 22px; display:flex; flex-direction:column; flex:1}
-  .dest-body h3{font-size:1.45rem; font-weight:800}
-  .dest-country{color:var(--teal); font-weight:800; font-size:.85rem; letter-spacing:.06em; text-transform:uppercase; margin:3px 0 9px}
-  .dest-body p{color:var(--muted); font-size:.95rem; flex:1}
-  .dest-meta{display:flex; gap:16px; margin:15px 0; font-size:.88rem; font-weight:700; color:var(--ink)}
-  .dest-meta span{display:inline-flex; align-items:center; gap:6px}
-  .dest-foot{display:flex; align-items:center; justify-content:space-between; gap:12px; border-top:1.5px dashed var(--line); padding-top:16px}
-  .price-from{font-size:.78rem; color:var(--muted); font-weight:700; text-transform:uppercase; letter-spacing:.06em}
-  .price-val{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:1.3rem; color:var(--orange-deep); line-height:1.1}
-  .dest-book{padding:10px 19px; min-height:44px}
-
-  /* ---------- packages (ticket style) ---------- */
-  .packages{background:linear-gradient(180deg,transparent, var(--sky-soft) 18%, var(--sky-soft) 82%, transparent)}
-  .pack-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px; align-items:stretch}
-  .ticket{background:var(--surface); border-radius:var(--radius); border:1px solid var(--line); overflow:hidden; display:flex; flex-direction:column; box-shadow:0 12px 32px rgba(3,105,161,.1); position:relative}
-  .ticket.featured{border:2.5px solid var(--orange); transform:translateY(-12px); box-shadow:0 24px 48px rgba(249,115,22,.22)}
-  .ticket-head{padding:26px 26px 20px; color:#fff; position:relative; overflow:hidden}
-  .ticket-head h3{font-size:1.55rem; font-weight:800; position:relative; z-index:1}
-  .ticket-head .route{font-weight:700; color:rgba(255,255,255,.88); font-size:.92rem; position:relative; z-index:1; margin-top:4px}
-  .stamp{display:inline-block; position:relative; z-index:2; background:var(--sun); color:#713f12; font-size:.7rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; padding:6px 11px; border-radius:8px; transform:rotate(-2deg); margin-bottom:12px}
-  .ticket-body{padding:22px 26px; flex:1}
-  .ticket-price{display:flex; align-items:baseline; gap:8px; margin-bottom:4px}
-  .ticket-price b{font-family:"Bricolage Grotesque",sans-serif; font-size:2.1rem; font-weight:800; color:var(--ink)}
-  .ticket-price span{color:var(--muted); font-weight:700; font-size:.88rem}
-  .ticket-dur{display:inline-flex; align-items:center; gap:7px; background:var(--sky-soft); color:var(--sky-deep); font-weight:800; font-size:.85rem; padding:6px 13px; border-radius:999px; margin:8px 0 16px}
-  @media (prefers-color-scheme: dark){ .ticket-dur{color:#7dd3fc} }
-  .highlights{list-style:none; margin:0; padding:0; display:grid; gap:10px}
-  .highlights li{display:flex; gap:10px; align-items:flex-start; font-size:.95rem; color:var(--ink)}
-  .highlights svg{flex:none; margin-top:3px}
-  .ticket-foot{border-top:2px dashed var(--line); padding:18px 26px 24px; position:relative}
-  .ticket-foot::before,.ticket-foot::after{content:""; position:absolute; top:-13px; width:24px; height:24px; border-radius:50%; background:var(--sky-soft)}
-  .ticket-foot::before{left:-13px} .ticket-foot::after{right:-13px}
-  .ticket-foot .btn{width:100%}
-
-  /* steps */
-  .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:24px; position:relative}
-  .step{text-align:center; padding:8px 14px; position:relative}
-  .step-num{width:70px; height:70px; margin:0 auto 16px; border-radius:50%; display:grid; place-items:center; font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:1.6rem; color:#fff; box-shadow:0 14px 28px rgba(3,105,161,.25)}
-  .step h3{font-size:1.25rem; font-weight:800; margin-bottom:8px}
-  .step p{color:var(--muted); font-size:.96rem}
-
-  /* ---------- booking ---------- */
-  .booking{background:linear-gradient(150deg,#075985,#0ea5e9 55%,#0d9488); color:#fff; position:relative; overflow:hidden}
-  .booking .eyebrow{color:#fde68a} .booking .eyebrow::before{background:var(--sun)}
-  .booking .section-head p{color:#e0f2fe}
-  .booking-grid{display:grid; grid-template-columns:1.25fr .85fr; gap:28px; align-items:start; position:relative; z-index:2}
-  .book-card{background:var(--surface); color:var(--ink); border-radius:var(--radius); padding:30px; box-shadow:0 30px 60px rgba(2,44,68,.35)}
-  .book-card h3{font-size:1.5rem; font-weight:800; margin-bottom:6px}
-  .book-card .sub{color:var(--muted); font-size:.95rem; margin-bottom:22px}
-  .form-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px}
-  .form-grid .full{grid-column:1/-1}
-  .stepper{display:flex; align-items:center; gap:0; border:1.5px solid var(--line); border-radius:14px; overflow:hidden}
-  .stepper button{width:50px; min-height:50px; border:0; background:var(--sky-soft); color:var(--sky-deep); font-size:1.3rem; font-weight:800}
-  .stepper input{border:0 !important; text-align:center; border-radius:0 !important}
-  .stepper input:focus{outline:none}
-  .form-error{display:none; background:#fef2f2; border:1.5px solid #fecaca; color:#b91c1c; font-weight:700; border-radius:14px; padding:13px 16px; margin-top:16px; font-size:.94rem}
-  .form-error.show{display:block}
-  .confirm{display:none; margin-top:18px; background:#ecfdf5; border:1.5px solid #6ee7b7; color:#065f46; border-radius:16px; padding:18px}
-  .confirm.show{display:block; animation:pop .35s ease}
-  @keyframes pop{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
-  .confirm h4{margin:0 0 6px; font-family:"Bricolage Grotesque",sans-serif; font-size:1.2rem; display:flex; align-items:center; gap:9px}
-  .confirm p{font-size:.95rem}
-  .confirm .ref{display:inline-block; margin-top:10px; background:#fff; border:1.5px dashed #34d399; padding:6px 14px; border-radius:10px; font-weight:800; letter-spacing:.06em}
-  .summary{background:rgba(255,255,255,.13); border:1.5px solid rgba(255,255,255,.4); border-radius:var(--radius); padding:28px; backdrop-filter:blur(8px)}
-  .summary h3{font-size:1.35rem; font-weight:800; margin-bottom:18px}
-  .sum-row{display:flex; justify-content:space-between; gap:14px; padding:11px 0; border-bottom:1px dashed rgba(255,255,255,.35); font-size:.97rem}
-  .sum-row span{color:#bae6fd; font-weight:600}
-  .sum-row b{text-align:right}
-  .sum-total{display:flex; justify-content:space-between; align-items:baseline; padding-top:16px}
-  .sum-total span{font-weight:800}
-  .sum-total b{font-family:"Bricolage Grotesque",sans-serif; font-size:1.8rem; color:#fde68a}
-  .summary .note{font-size:.86rem; color:#e0f2fe; margin-top:12px}
-
-  /* testimonials */
-  .testi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px}
-  .testi{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:28px; box-shadow:0 10px 28px rgba(3,105,161,.07); display:flex; flex-direction:column}
-  .stars{display:flex; gap:3px; margin-bottom:15px}
-  .testi blockquote{margin:0 0 20px; font-size:1.02rem; flex:1}
-  .testi-who{display:flex; align-items:center; gap:13px}
-  .avatar{width:50px; height:50px; border-radius:50%; display:grid; place-items:center; color:#fff; font-weight:800; font-family:"Bricolage Grotesque",sans-serif; font-size:1.05rem; flex:none}
-  .testi-who b{display:block; line-height:1.25}
-  .testi-who span{color:var(--muted); font-size:.87rem; font-weight:600}
-
-  /* newsletter */
-  .newsletter{padding:0 0 84px}
-  .news-card{position:relative; overflow:hidden; border-radius:28px; padding:52px 40px; text-align:center; color:#fff;
-    background:radial-gradient(520px 260px at 90% -20%, rgba(251,191,36,.6), transparent 60%), linear-gradient(135deg,var(--orange-deep),var(--orange) 55%,#fb923c)}
-  .news-card h2{font-size:clamp(1.9rem,4.4vw,2.8rem); font-weight:800; margin-bottom:12px; position:relative; z-index:1}
-  .news-card p{color:#ffedd5; max-width:540px; margin:0 auto 26px; position:relative; z-index:1}
-  .news-form{display:flex; gap:12px; max-width:560px; margin:0 auto; position:relative; z-index:1}
-  .news-form input{flex:1; border:0; border-radius:999px; padding:14px 22px; font-weight:600; color:var(--ink); background:#fff; min-height:54px; min-width:0}
-  .news-form input:focus{outline:3px solid rgba(255,255,255,.65)}
-  .news-form .btn{background:#0b2536; color:#fff; box-shadow:0 12px 26px rgba(0,0,0,.25); padding-inline:30px}
-  .news-msg{margin-top:18px; font-weight:800; min-height:1.5em; position:relative; z-index:1}
-  .news-msg.ok{color:#ecfdf5} .news-msg.err{color:#fff7ed; text-decoration:underline}
-
-  /* footer */
-  footer{background:#082f45; color:#bae6fd}
-  .foot-grid{display:grid; grid-template-columns:1.5fr 1fr 1fr 1.2fr; gap:36px; padding:64px 0 44px}
-  footer .logo-name{color:#fff}
-  footer h4{color:#fff; font-family:"Bricolage Grotesque",sans-serif; font-size:1.08rem; margin:0 0 16px}
-  footer ul{list-style:none; margin:0; padding:0; display:grid; gap:10px}
-  footer a{text-decoration:none; font-weight:600; display:inline-block; padding:3px 0}
-  footer a:hover{color:#fde68a}
-  .foot-about{font-size:.95rem; margin-top:14px; max-width:300px}
-  .foot-contact li{display:flex; gap:10px; align-items:flex-start; font-weight:600; font-size:.95rem}
-  .foot-contact svg{flex:none; margin-top:3px}
-  .foot-bottom{border-top:1px solid rgba(186,230,253,.22); padding:20px 0 26px; display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; font-size:.88rem; font-weight:600}
-  .foot-bottom b{color:#fde68a}
-
-  .to-top{position:fixed; right:18px; bottom:calc(18px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px))); z-index:55; width:50px; height:50px; border-radius:50%; border:0; background:var(--orange); color:#fff; display:none; place-items:center; box-shadow:0 14px 30px rgba(249,115,22,.45)}
-  .to-top.show{display:grid}
-
-  /* ---------- responsive ---------- */
-  @media (max-width:1020px){
-    .dest-grid,.pack-grid,.testi-grid{grid-template-columns:repeat(2,1fr)}
-    .ticket.featured{transform:none}
-    .trust-grid{grid-template-columns:repeat(2,1fr)}
-    .foot-grid{grid-template-columns:1fr 1fr}
-    .hero-art{opacity:.45}
-  }
-  @media (max-width:820px){
-    .menu,.nav-cta{display:none}
-    .burger{display:grid}
-    .search-grid{grid-template-columns:1fr 1fr}
-    .search-grid .btn{grid-column:1/-1}
-    .booking-grid{grid-template-columns:1fr}
-    .steps{grid-template-columns:1fr; gap:34px}
-    .section{padding:62px 0}
-  }
-  @media (max-width:600px){
-    .wrap{width:calc(100% - 32px)}
-    .dest-grid,.pack-grid,.testi-grid,.trust-grid{grid-template-columns:1fr}
-    .search-grid,.form-grid{grid-template-columns:1fr}
-    .hero-inner{padding:54px 0 140px}
-    .hero-stats{gap:22px}
-    .news-form{flex-direction:column}
-    .news-card{padding:42px 22px}
-    .book-card{padding:24px 20px}
-    .foot-grid{grid-template-columns:1fr; gap:30px; padding:50px 0 36px}
-    .topbar .wrap{justify-content:center; text-align:center}
-    .topbar .hide-sm{display:none}
-  }
-  @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto}
-    *{transition:none !important; animation:none !important}
-  }
-
-/* ---- RWS enhancements: badge, WhatsApp, video, included, blog, map, share, newsletter ---- */
+:root{--ocean:#0b3d4a;--ocean2:#0e5568;--teal:#0e7490;--sun:#f97316;--sun2:#fb923c;--sand:#fdf6ec;--cream:#fffaf3;--ink:#16242a;--muted:#5a6d75;--line:#e8ddd0;--white:#fff;--green:#15803d;--shadow:0 20px 50px rgba(11,61,74,.16);--shadow-sm:0 8px 26px rgba(11,61,74,.1);--r:20px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:"Inter",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+h1,h2,h3{font-family:"Sora",sans-serif;line-height:1.15;margin:0;color:var(--ocean)}
+p{margin:0}a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+section{padding:84px 0}
+.eyebrow{font-size:.74rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--sun)}
+.sec-head{max-width:700px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.8rem);margin:12px 0}
+.sec-head p{color:var(--muted)}
+.sec-head.center{margin-inline:auto;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:13px 26px;border-radius:999px;border:1px solid transparent;font-weight:700;font-size:.95rem;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px)}
+.btn-sun{background:linear-gradient(135deg,var(--sun2),var(--sun));color:#fff;box-shadow:0 12px 26px rgba(249,115,22,.35)}
+.btn-ocean{background:var(--ocean);color:#fff}
+.btn-ocean:hover{background:var(--ocean2)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.btn-outline{border-color:var(--line);background:#fff;color:var(--ocean)}
+.btn-outline:hover{border-color:var(--sun);color:var(--sun)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+/* badge + whatsapp */
 .demo-badge{position:fixed;left:14px;bottom:14px;z-index:999;background:#ffd34d;color:#222;font-weight:800;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:8px 14px;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.3)}
 .rws-wa{position:fixed;right:18px;bottom:18px;z-index:998;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.35);transition:transform .2s}
 .rws-wa:hover{transform:scale(1.08)}
 .rws-wa svg{width:32px;height:32px}
-.rws-video video{width:100%;max-width:860px;display:block;margin:24px auto 0;border-radius:18px;box-shadow:0 18px 45px rgba(0,0,0,.18);background:#000}
+/* header */
+.topbar{background:var(--ocean);color:#c4d8dd;font-size:.83rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:14px;padding-block:9px;flex-wrap:wrap}
+.topbar span{display:inline-flex;gap:7px;align-items:center}
+header{position:sticky;top:0;z-index:60;background:rgba(255,250,243,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:74px}
+.logo{display:flex;align-items:center;gap:11px}
+.logo-mark{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--ocean));display:grid;place-items:center;color:#fff;font-size:1.3rem}
+.logo-name{font-family:"Sora",sans-serif;font-size:1.3rem;font-weight:800;color:var(--ocean);line-height:1}
+.logo-name em{font-style:normal;color:var(--sun)}
+.logo-sub{display:block;font-size:.62rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+nav.main{display:flex;gap:4px}
+nav.main a{padding:11px 13px;border-radius:999px;font-weight:600;font-size:.93rem;color:var(--muted)}
+nav.main a:hover{color:var(--ocean);background:var(--sand)}
+.burger{display:none;width:48px;height:48px;border-radius:12px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger i{display:block;width:20px;height:2px;background:var(--ocean);border-radius:2px}
+.mobile-nav{display:none;border-top:1px solid var(--line);padding:8px 0 16px}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:flex;min-height:48px;align-items:center;padding:10px 4px;font-weight:700;border-bottom:1px solid var(--line)}
+.mobile-nav .btn{width:100%;margin-top:12px}
+/* hero */
+.hero{position:relative;padding:0;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(6,38,47,.88) 0%,rgba(6,38,47,.62) 55%,rgba(6,38,47,.25) 100%)}
+.hero-in{position:relative;padding:clamp(64px,9vw,110px) 0}
+.hero h1{color:#fff;font-size:clamp(2.5rem,5.8vw,4.2rem);max-width:16ch}
+.hero h1 em{font-style:normal;color:var(--sun2)}
+.hero p.lede{color:#d7e5e8;font-size:1.1rem;margin:20px 0 28px;max-width:56ch}
+.hero-cta{display:flex;gap:13px;flex-wrap:wrap}
+.hero-proof{display:flex;gap:30px;flex-wrap:wrap;margin-top:38px}
+.hero-proof b{font-family:"Sora",sans-serif;font-size:1.6rem;color:#fff;display:block;line-height:1}
+.hero-proof span{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#a9c6cd;font-weight:700}
+/* finder */
+.finder-shell{margin-top:-40px;position:relative;z-index:5}
+.finder-card{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:24px}
+.finder-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.finder-title h2{font-size:1.3rem}
+.finder-title button{background:none;border:0;color:var(--sun);font-weight:800;text-decoration:underline;text-underline-offset:3px;min-height:36px}
+.finder-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr auto;gap:12px;align-items:end}
+.field label{display:block;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;min-height:50px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--cream)}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--sun);box-shadow:0 0 0 3px rgba(249,115,22,.2)}
+/* trips */
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}
+.chip{min-height:42px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:.9rem;color:var(--muted)}
+.chip.active{background:var(--ocean);border-color:var(--ocean);color:#fff}
+.chip:hover{border-color:var(--sun)}
+.results-line{color:var(--muted);font-size:.94rem;margin-bottom:22px}
+.results-line strong{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-photo{position:relative;aspect-ratio:16/10;overflow:hidden}
+.card-photo img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-photo img{transform:scale(1.05)}
+.badge-dest{position:absolute;top:14px;left:14px;background:rgba(11,61,74,.88);color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.badge-days{position:absolute;top:14px;right:14px;background:var(--sun);color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.card-price{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.95);color:var(--ocean);font-weight:800;font-size:1.05rem;padding:7px 15px;border-radius:11px}
+.card-price small{font-weight:600;color:var(--muted);font-size:.72rem}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-body h3{font-size:1.28rem}
+.card-body .route{color:var(--muted);font-size:.92rem;font-weight:600}
+.trip-meta{display:flex;gap:14px;flex-wrap:wrap;padding:12px 0;border-block:1px solid var(--line);font-size:.88rem;font-weight:700}
+.trip-meta small{color:var(--muted);font-weight:600}
+.card-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:6px}
+.rating{font-weight:800;color:var(--ocean)}
+.rating span{color:#d99a2b}
+.empty{display:none;text-align:center;padding:56px 24px;border:1px dashed var(--line);border-radius:var(--r)}
+.empty.show{display:block}
+/* services */
+.services{background:var(--sand)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;transition:transform .2s,box-shadow .2s}
+.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.svc-icon{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--ocean));color:#fff;display:grid;place-items:center;margin-bottom:16px;font-size:1.4rem}
+.svc h3{font-size:1.2rem;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:.94rem}
+/* calculator */
+.calc{background:var(--ocean);color:#e6eef0}
+.calc .sec-head h2{color:#fff}
+.calc .sec-head p{color:#b3c9ce}
+.calc-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+.calc-card{background:#fff;color:var(--ink);border-radius:22px;padding:30px;box-shadow:var(--shadow)}
+.calc-card .field{margin-bottom:16px}
+.calc-card output{font-weight:800;color:var(--sun)}
+.calc-result{background:linear-gradient(150deg,var(--sun2),var(--sun));color:#fff;border-radius:22px;padding:34px 30px;box-shadow:var(--shadow)}
+.calc-result .lbl{font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.92}
+.calc-result .big{font-family:"Sora",sans-serif;font-size:clamp(2.2rem,5vw,3.2rem);line-height:1.1;margin:10px 0 6px}
+.calc-result p{opacity:.93;font-size:.95rem}
+.calc-rows{margin-top:24px;border-top:1px solid rgba(255,255,255,.35);padding-top:18px;display:grid;gap:10px;font-size:.95rem}
+.calc-rows div{display:flex;justify-content:space-between;gap:16px}
+.calc-rows b{font-size:1.05rem}
+/* itinerary tabs */
+.itin{background:#fff}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.tabs button{min-height:48px;padding:11px 22px;border-radius:999px;border:1px solid var(--line);background:var(--cream);font-weight:700;font-size:.92rem}
+.tabs button.active{background:var(--sun);border-color:var(--sun);color:#fff}
+.itin-panel{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.itin-panel img{width:100%;height:380px;object-fit:cover;border-radius:var(--r);box-shadow:var(--shadow-sm)}
+.itin-days{display:grid;gap:0}
+.itin-day{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.itin-day:last-child{border-bottom:0}
+.itin-day .dnum{width:44px;height:44px;border-radius:50%;background:var(--sand);color:var(--ocean);display:grid;place-items:center;font-weight:800;font-family:"Sora",sans-serif}
+.itin-day h4{margin:0 0 4px;font-size:1.05rem;color:var(--ocean)}
+.itin-day p{color:var(--muted);font-size:.93rem}
+/* video */
+.video-sec{background:var(--sand)}
+.video-sec video{width:100%;max-width:860px;display:block;margin:26px auto 0;border-radius:20px;box-shadow:var(--shadow);background:#000}
+.video-cap{text-align:center;color:var(--muted);margin-top:14px;font-size:.9rem}
+/* why + testimonials */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;text-align:center;box-shadow:var(--shadow-sm)}
+.why .n{font-family:"Sora",sans-serif;font-size:2rem;font-weight:800;color:var(--sun)}
+.why h3{font-size:1.05rem;margin:8px 0 6px}
+.why p{color:var(--muted);font-size:.9rem}
+.testi{background:var(--sand)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testi-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:14px}
+.stars{color:#d99a2b;font-size:1.1rem;letter-spacing:2px}
+.testi-card blockquote{margin:0;font-size:1rem;line-height:1.65}
+.testi-who{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.testi-who .avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800}
+.testi-who strong{display:block;line-height:1.3}
+.testi-who span{color:var(--muted);font-size:.86rem}
+.sample-note{text-align:center;color:var(--muted);font-size:.85rem;margin-top:22px}
+/* included */
+.included{background:#fff}
 .inc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.rws-inc{border-radius:14px;padding:18px 20px;display:flex;gap:12px;align-items:flex-start;text-align:left}
-.rws-inc b{display:block;margin-bottom:3px}
-.rws-inc .tick{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff}
-.rws-blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.rws-post{border-radius:16px;overflow:hidden;text-align:left}
-.rws-post .thumb{height:150px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.05rem;padding:16px;text-align:center}
-.rws-post .thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.rws-post .body{padding:18px 20px}
-.rws-post .date{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
-.rws-post h3{margin:8px 0;font-size:1.12rem;line-height:1.35}
-.rws-post p{font-size:.93rem}
-.rws-share{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;margin-top:34px;padding:18px;border-radius:16px}
-.rws-share span{font-weight:800}
-.rws-share a{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:9px 16px;border-radius:999px;font-weight:700;font-size:.9rem;color:#fff;text-decoration:none}
-.rws-share a.fb{background:#1877f2}.rws-share a.x{background:#111}.rws-share a.wa{background:#25d366}.rws-share a.ig{background:linear-gradient(45deg,#f09433,#dc2743,#bc1888)}
-.rws-share svg{width:17px;height:17px;fill:#fff}
-.rws-map iframe{width:100%;height:340px;border:0;border-radius:18px}
-.rws-news-card{border-radius:22px;padding:40px 30px;text-align:center}
-.rws-news-card h2{margin-bottom:8px}
-.rws-news-card p{max-width:520px;margin:10px auto 22px}
-.rws-news-form{display:flex;gap:10px;max-width:520px;margin:0 auto}
-.rws-news-form input{flex:1;min-height:52px;border-radius:999px;border:0;padding:12px 20px;min-width:0}
-.rws-news-btn{min-height:52px;border:0;border-radius:999px;padding:12px 26px;font-weight:800;cursor:pointer}
-.rws-news-msg{margin-top:14px;font-weight:700;min-height:1.4em}
-.rws-studio{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;padding:18px 0;font-size:.9rem;text-align:center}
-.rws-studio a{font-weight:700}
-@media(max-width:900px){.inc-grid,.rws-blog-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.inc-grid,.rws-blog-grid{grid-template-columns:1fr}.rws-news-form{flex-direction:column}.rws-news-form input,.rws-news-btn{width:100%}}
-
-.hero img.rws-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
-.dest-scene svg{z-index:0}
-.dest-scene img.rws-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
-.rws-wa{bottom:84px}
-.rws-video{padding:84px 0}
-.rws-video .section-head{margin-inline:auto;text-align:center}
-.rws-services{padding:84px 0}
-.rws-services .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.rws-services .svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(3,105,161,.08)}
-.rws-services .svc h3{font-size:1.25rem;margin-bottom:8px}
-.rws-services .svc p{color:var(--muted);font-size:.95rem}
-.rws-included{padding:84px 0;background:var(--sky-soft)}
-.rws-inc{background:var(--surface);border:1px solid var(--line)}
-.rws-inc .tick{background:var(--teal)}
-.rws-inc span{color:var(--muted)}
-.rws-blog{padding:84px 0}
-.rws-post{background:var(--surface);border:1px solid var(--line);box-shadow:0 10px 28px rgba(3,105,161,.07)}
-.rws-post .date{color:var(--orange-deep)}
-.rws-post p{color:var(--muted)}
-.rws-share{border:1.5px dashed var(--line);background:var(--surface)}
-.rws-map{padding:64px 0}
-.rws-foot-map{padding:0}
-.rws-foot-map iframe{width:100%;height:260px;border:0;display:block}
-.rws-studio a{color:#fde68a}
-@media(max-width:900px){.rws-services .svc-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.rws-services .svc-grid{grid-template-columns:1fr}}
+.inc{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;gap:12px;align-items:flex-start}
+.inc .tick{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ocean);color:#fff;display:grid;place-items:center;font-weight:800}
+.inc b{display:block;margin-bottom:3px}
+.inc span{color:var(--muted);font-size:.93rem}
+/* blog */
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.post{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.post .thumb{height:170px;overflow:hidden}
+.post .thumb img{width:100%;height:100%;object-fit:cover}
+.post .body{padding:20px}
+.post .date{font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--sun)}
+.post h3{margin:8px 0;font-size:1.15rem;line-height:1.35}
+.post p{font-size:.93rem;color:var(--muted)}
+/* book */
+.book-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;align-items:start}
+.book-card{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:clamp(24px,4vw,38px)}
+.book-card h2{font-size:clamp(1.7rem,3.4vw,2.3rem);margin:8px 0}
+.book-card>p{color:var(--muted);margin-bottom:24px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-grid .full{grid-column:1/-1}
+.form-error{display:none;background:#fdf0ef;border:1px solid #f0c4c0;color:#8c2b23;border-radius:12px;padding:13px 16px;font-weight:700;font-size:.92rem;margin-bottom:16px}
+.form-error.show{display:block}
+.submit-btn{width:100%;margin-top:20px;min-height:54px;font-size:1rem}
+.confirm{display:none;text-align:center;padding:16px 6px 8px}
+.confirm.show{display:block}
+.confirm-icon{width:76px;height:76px;border-radius:50%;background:var(--ocean);color:#fff;display:grid;place-items:center;margin:0 auto 18px;font-size:2rem}
+.confirm h3{font-size:1.7rem;margin-bottom:10px}
+.confirm p{color:var(--muted);max-width:46ch;margin:0 auto}
+.confirm-summary{text-align:left;background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:24px auto;max-width:480px;display:grid;gap:9px}
+.confirm-summary div{display:flex;justify-content:space-between;gap:18px;font-size:.94rem}
+.confirm-summary span{color:var(--muted);font-weight:700}
+.side-card{background:linear-gradient(160deg,var(--ocean2),var(--ocean));color:#e6eef0;border-radius:22px;padding:32px 28px;box-shadow:var(--shadow)}
+.side-card h3{color:#fff;font-size:1.45rem;margin-bottom:10px}
+.side-card>p{color:#b3c9ce;font-size:.95rem;margin-bottom:22px}
+.contact-row{display:flex;gap:14px;padding:15px 0;border-top:1px solid rgba(255,255,255,.14)}
+.contact-row strong{display:block;color:#fff}
+.contact-row span{color:#b3c9ce;font-size:.9rem}
+.side-note{margin-top:22px;background:rgba(249,115,22,.16);border:1px solid rgba(249,115,22,.45);border-radius:14px;padding:16px 18px;font-size:.92rem;color:#ffe1c9}
+/* map share newsletter */
+.map-sec{background:#fff;padding-top:0}
+.map-sec iframe{width:100%;height:340px;border:0;border-radius:20px;box-shadow:var(--shadow-sm)}
+.share{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;margin-top:34px;padding:18px;border:1px dashed var(--line);border-radius:16px;background:#fff}
+.share span{font-weight:800}
+.share a{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:9px 16px;border-radius:999px;font-weight:700;font-size:.9rem;color:#fff}
+.share a.fb{background:#1877f2}.share a.x{background:#111}.share a.wa{background:#25d366}
+.news{padding:0 0 84px;background:#fff}
+.news-card{background:linear-gradient(135deg,var(--ocean2),var(--ocean));color:#fff;border-radius:22px;padding:42px 30px;text-align:center}
+.news-card h2{color:#fff;margin-bottom:8px}
+.news-card p{color:#c4d8dd;max-width:520px;margin:10px auto 22px}
+.news-form{display:flex;gap:10px;max-width:520px;margin:0 auto}
+.news-form input{flex:1;min-height:52px;border-radius:999px;border:0;padding:12px 20px;min-width:0}
+.news-btn{min-height:52px;border:0;border-radius:999px;padding:12px 26px;font-weight:800;cursor:pointer;background:linear-gradient(135deg,var(--sun2),var(--sun));color:#fff}
+.news-msg{margin-top:14px;font-weight:700;min-height:1.4em;color:var(--sun2)}
+/* footer */
+footer{background:var(--ocean);color:#a9c6cd;padding:64px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:36px;padding-bottom:44px}
+footer .logo-name{color:#fff}
+.foot-about{font-size:.94rem;margin-top:16px;max-width:34ch}
+footer h4{color:#fff;font-family:"Sora",sans-serif;font-size:1.1rem;margin:4px 0 16px}
+.foot-links{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.foot-links a{display:inline-flex;align-items:center;min-height:36px;font-size:.94rem}
+.foot-links a:hover{color:var(--sun2)}
+.foot-contact{display:grid;gap:12px;font-size:.94rem}
+.foot-contact a{color:#fff;font-weight:700}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding:20px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.87rem}
+.foot-bottom a{color:var(--sun2);font-weight:700}
+.studio-strip{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;padding:18px 0;font-size:.9rem;text-align:center;border-top:1px solid rgba(255,255,255,.12)}
+.studio-strip a{color:var(--sun2);font-weight:700}
+@media (max-width:1020px){
+  .grid,.testi-grid,.svc-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .finder-grid{grid-template-columns:1fr 1fr}
+  .finder-grid .btn{grid-column:1/-1}
+  .calc-grid,.book-grid,.itin-panel{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){nav.main,.header-cta .btn{display:none}.burger{display:flex}.topbar .wrap{justify-content:center}}
+@media (max-width:620px){
+  .wrap{width:calc(100% - 32px)}
+  section{padding:58px 0}
+  .grid,.testi-grid,.svc-grid,.inc-grid,.blog-grid,.why-grid{grid-template-columns:1fr}
+  .finder-grid{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .news-form{flex-direction:column}.news-form input,.news-btn{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .itin-panel img{height:260px}
+}
 </style>
 </head>
 <body>
 <div class="demo-badge">Demo Website</div>
+<a class="rws-wa" href="https://wa.me/923053702871" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 5.9L4 29l8.3-1.5c1.7.9 3.7 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.2c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.9.9.9-4.8-.2-.4C5.4 17.7 5 16.4 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.2-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.6-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.4-.5-2.7-1.7-1-1-1.7-2.1-1.9-2.5-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5.1.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.2-.7-.4z"/></svg></a>
 
-<!-- top bar -->
 <div class="topbar">
   <div class="wrap">
-    <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.1-.45c.9.34 1.85.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg> +92 51 844 2026</span>
-    <span class="hide-sm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> hello@wanderlusttravels.example</span>
-    <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Open Mon–Sat, 9 AM – 9 PM</span>
+    <span>📞 +92 51 555 2026</span>
+    <span>✉️ hello@wanderlusttravels.example</span>
+    <span>🕘 Mon – Sat, 9:00 AM – 7:00 PM</span>
+    <span>📍 Blue Area, Islamabad</span>
   </div>
 </div>
 
-<!-- header -->
-<header class="site">
-  <div class="wrap">
-    <nav class="nav" aria-label="Main navigation">
-      <a class="logo" href="#top" aria-label="WanderLust Travels home">
-        <span class="logo-mark" aria-hidden="true">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="2"/><path d="M15.5 8.5 13 13l-4.5 2.5L11 11z" fill="#fde68a"/></svg>
-        </span>
-        <span class="logo-name">Wander<em>Lust</em><span class="logo-sub">Travels</span></span>
-      </a>
-      <ul class="menu">
-        <li><a href="#destinations">Destinations</a></li>
-        <li><a href="#packages">Tour Packages</a></li>
-        <li><a href="#booking">Book a Trip</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <a class="btn btn-orange nav-cta" href="#booking">Plan My Trip</a>
-      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#home" aria-label="WanderLust Travels — home">
+      <span class="logo-mark">✈️</span>
+      <span><span class="logo-name">Wander<em>Lust</em></span><span class="logo-sub">Travels</span></span>
+    </a>
+    <nav class="main" aria-label="Main menu">
+      <a href="#home">Home</a><a href="#trips">Trips</a><a href="#services">Services</a>
+      <a href="#itinerary">Itineraries</a><a href="#blog">Blog</a><a href="#book">Contact</a>
     </nav>
-    <div class="mobile-menu" id="mobileMenu">
-      <a href="#destinations">Destinations</a>
-      <a href="#packages">Tour Packages</a>
-      <a href="#booking">Book a Trip</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#contact">Contact</a>
+    <div class="header-cta">
+      <a class="btn btn-sun" href="#book">Plan My Trip</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav"><i></i><i></i><i></i></button>
     </div>
   </div>
+  <div class="wrap"><nav class="mobile-nav" id="mobileNav" aria-label="Mobile menu">
+    <a href="#home">Home</a><a href="#trips">Trips</a><a href="#services">Services</a>
+    <a href="#itinerary">Itineraries</a><a href="#blog">Blog</a><a href="#book">Contact</a>
+    <a class="btn btn-sun" href="#book">Plan My Trip</a>
+  </nav></div>
 </header>
 
-<!-- hero -->
-<section class="hero" id="top">
-  <img class="rws-photo" src="https://picsum.photos/seed/travel-hero-1/800/600" alt="Mountain landscape at sunset" loading="lazy" onerror="this.remove()">
-  <svg class="flight-path" viewBox="0 0 1200 560" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M-40 470 C 260 300, 520 520, 800 300 S 1150 120, 1260 90" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2.5" stroke-dasharray="3 12" stroke-linecap="round"/>
-    <g transform="translate(1015,168) rotate(24)"><path d="M0 0 L34 10 L0 20 L8 10 Z" fill="#fff"/><path d="M8 10 L34 10" stroke="#bae6fd" stroke-width="2"/></g>
-  </svg>
-  <!-- sun + mountains illustration -->
-  <svg class="hero-art" viewBox="0 0 560 380" aria-hidden="true">
-    <circle cx="430" cy="88" r="52" fill="#fbbf24"/>
-    <circle cx="430" cy="88" r="74" fill="rgba(251,191,36,.25)"/>
-    <ellipse cx="150" cy="80" rx="72" ry="24" fill="rgba(255,255,255,.85)"/>
-    <ellipse cx="205" cy="66" rx="48" ry="20" fill="rgba(255,255,255,.85)"/>
-    <path d="M0 380 L150 150 L260 300 L340 180 L470 330 L560 230 L560 380 Z" fill="#075985" opacity=".55"/>
-    <path d="M0 380 L110 220 L215 340 L320 215 L450 360 L560 275 L560 380 Z" fill="#0c4a6e" opacity=".8"/>
-    <path d="M110 220 L132 252 L110 262 L88 250 Z" fill="#fff"/>
-    <path d="M320 215 L342 247 L320 257 L298 245 Z" fill="#fff"/>
-    <path d="M0 380 Q 140 345 280 368 T 560 362 L560 380 Z" fill="#14b8a6"/>
-  </svg>
-  <div class="wrap">
-    <div class="hero-inner">
-      <span class="hero-badge">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="#fde68a"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
-        Rated 4.9 by 12,000+ happy travellers
-      </span>
-      <h1>The world is waiting.<br>Pack light, <span class="hl">travel far.</span></h1>
-      <p class="lead">From the peaks of Hunza to the beaches of the Maldives, WanderLust Travels plans your flights, hotels and tours in one simple booking — so all you have to do is show up and explore.</p>
-      <div class="hero-stats">
-        <div><b>120+</b><span>Destinations</span></div>
-        <div><b>12k+</b><span>Trips booked</span></div>
-        <div><b>15 yrs</b><span>Of experience</span></div>
-        <div><b>24/7</b><span>Traveller support</span></div>
-      </div>
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1800&q=80" alt="Road trip through mountain valleys at golden hour" fetchpriority="high"></div>
+  <div class="wrap hero-in">
+    <p class="eyebrow" style="color:var(--sun2)">Est. 2016 · Islamabad</p>
+    <h1>Travel far. <em>Travel well.</em> Travel with people who care.</h1>
+    <p class="lede">From Hunza's valleys to the Maldives' beaches, WanderLust builds trips the way we'd want them ourselves — small groups, honest prices, handpicked stays, and a real travel expert on call from planning to homecoming.</p>
+    <div class="hero-cta">
+      <a class="btn btn-sun" href="#trips">Find Your Trip →</a>
+      <a class="btn btn-ghost" href="#calculator">Estimate My Trip Cost</a>
+    </div>
+    <div class="hero-proof">
+      <div><b>12,400+</b><span>Happy travellers</span></div>
+      <div><b>60+</b><span>Destinations</span></div>
+      <div><b>4.9 ★</b><span>Average rating</span></div>
+      <div><b>24/7</b><span>On-trip support</span></div>
     </div>
   </div>
-  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 55 Q 240 5 480 45 T 960 45 T 1440 35 L1440 90 L0 90 Z"/></svg>
 </section>
 
-<!-- search / booking strip -->
-<div class="wrap search-strip">
-  <div class="search-card">
-    <div class="search-tabs" role="tablist" aria-label="Trip type">
-      <button type="button" class="active" data-trip="Holiday">Holiday</button>
-      <button type="button" data-trip="Honeymoon">Honeymoon</button>
-      <button type="button" data-trip="Family Trip">Family Trip</button>
-      <button type="button" data-trip="Group Tour">Group Tour</button>
-    </div>
-    <form class="search-grid" id="searchForm">
-      <div class="field">
-        <label for="searchDest">Where do you want to go?</label>
-        <select id="searchDest">
-          <option value="">Anywhere — surprise me</option>
-          <option>Hunza Valley</option><option>Dubai</option><option>Istanbul</option>
-          <option>Maldives</option><option>Murree</option><option>Bangkok</option>
-        </select>
-      </div>
-      <div class="field">
-        <label for="searchDate">Travel date</label>
-        <input type="date" id="searchDate">
-      </div>
-      <div class="field">
-        <label for="searchTravellers">Travellers</label>
-        <select id="searchTravellers">
-          <option value="1">1 traveller</option><option value="2" selected>2 travellers</option>
-          <option value="3">3 travellers</option><option value="4">4 travellers</option>
-          <option value="5">5 travellers</option><option value="6">6+ travellers</option>
-        </select>
-      </div>
-      <button class="btn btn-orange" type="submit">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
-        Search Trips
-      </button>
+<!-- FINDER -->
+<div class="wrap finder-shell">
+  <div class="finder-card" role="search" aria-label="Find a trip">
+    <div class="finder-title"><h2>Find your perfect trip</h2><button type="button" id="resetFinder">Reset all filters</button></div>
+    <form class="finder-grid" id="finderForm">
+      <div class="field"><label for="q">Destination or keyword</label><input id="q" type="search" placeholder="e.g. Hunza, beach, Dubai…" autocomplete="off"></div>
+      <div class="field"><label for="catSel">Trip type</label><select id="catSel"><option value="all">All trips</option><option value="Pakistan">Pakistan</option><option value="International">International</option><option value="Honeymoon">Honeymoon</option></select></div>
+      <div class="field"><label for="budgetSel">Budget per person</label><select id="budgetSel"><option value="all">Any budget</option><option value="0-60000">Under PKR 60,000</option><option value="60000-200000">PKR 60,000 – 200,000</option><option value="200000-99999999">Over PKR 200,000</option></select></div>
+      <div class="field"><label for="daysSel">Trip length</label><select id="daysSel"><option value="0">Any length</option><option value="3">Up to 3 days</option><option value="5">Up to 5 days</option><option value="7">Up to 7 days</option></select></div>
+      <button class="btn btn-ocean" type="submit">🔍 Search trips</button>
     </form>
-    <p class="search-note" id="searchNote" role="status" aria-live="polite"></p>
   </div>
 </div>
 
-<!-- trust -->
-<section class="trust">
-  <div class="wrap trust-grid">
-    <div class="trust-item">
-      <span class="trust-icon" style="background:var(--sky)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4"/></svg></span>
-      <div><b>Licensed &amp; trusted</b><span>Fully registered travel agency with secure payments.</span></div>
-    </div>
-    <div class="trust-item">
-      <span class="trust-icon" style="background:var(--orange)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2.2 0 3 6 1.6 6 4 0 1.3-1.3 2.3-3 2.3-1.4 0-2.6-.6-3.2-1.7"/></svg></span>
-      <div><b>Best price promise</b><span>Find it cheaper elsewhere and we will match the price.</span></div>
-    </div>
-    <div class="trust-item">
-      <span class="trust-icon" style="background:var(--teal)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg></span>
-      <div><b>Free date changes</b><span>Change your travel dates once at no extra cost.</span></div>
-    </div>
-    <div class="trust-item">
-      <span class="trust-icon" style="background:#0284c7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg></span>
-      <div><b>24/7 on-trip help</b><span>Real humans on call, wherever in the world you are.</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- destinations -->
-<section class="section" id="destinations">
+<!-- TRIPS -->
+<section id="trips" style="background:#fff">
   <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Top Destinations</span>
-      <h2>Places our travellers love most</h2>
-      <p>Six hand-picked escapes, from mountain valleys close to home to island beaches a short flight away. Pick a style to filter the list.</p>
+    <div class="sec-head">
+      <p class="eyebrow">Featured trips</p>
+      <h2>Trips our travellers keep recommending</h2>
+      <p>Fixed departures, small groups, everything arranged — transport, stays, meals where listed, and a guide who actually knows the place. Tap any trip to book it.</p>
     </div>
-    <div class="filters" role="group" aria-label="Filter destinations">
-      <button type="button" class="active" data-filter="all">All Destinations</button>
-      <button type="button" data-filter="mountains">Mountains</button>
-      <button type="button" data-filter="beach">Beach</button>
-      <button type="button" data-filter="city">City</button>
+    <div class="chips" role="group" aria-label="Filter by trip type">
+      <button type="button" class="chip active" data-cat="all">All trips</button>
+      <button type="button" class="chip" data-cat="Pakistan">Pakistan</button>
+      <button type="button" class="chip" data-cat="International">International</button>
+      <button type="button" class="chip" data-cat="Honeymoon">Honeymoon</button>
     </div>
-    <div class="dest-grid" id="destGrid">
-
-      <article class="dest-card" data-category="mountains">
-        <div class="dest-scene">
-          <img class="rws-photo" src="https://picsum.photos/seed/travel-hunza-1/800/600" alt="Destination photo" loading="lazy" onerror="this.remove()">
-          <svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs><linearGradient id="gHunza" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient></defs>
-            <rect width="400" height="190" fill="url(#gHunza)"/><circle cx="330" cy="42" r="24" fill="#fbbf24"/>
-            <path d="M0 190 L110 55 L185 150 L250 70 L400 190 Z" fill="#0369a1"/>
-            <path d="M110 55 L132 88 L110 98 L88 86 Z" fill="#fff"/><path d="M250 70 L268 97 L250 105 L233 95 Z" fill="#fff"/>
-            <path d="M0 190 L70 120 L150 190 Z" fill="#0d9488"/><path d="M400 190 L320 125 L250 190 Z" fill="#115e59"/>
-            <path d="M0 190 Q120 168 220 182 T400 178 L400 190 Z" fill="#14b8a6"/>
-          </svg>
-          <span class="dest-tag">Mountains</span>
-          <span class="dest-rating"><svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>4.9</span>
-        </div>
-        <div class="dest-body">
-          <h3>Hunza Valley</h3><p class="dest-country">Gilgit-Baltistan, Pakistan</p>
-          <p>Snow-capped Rakaposhi views, turquoise Attabad Lake and centuries-old forts along the Karakoram Highway.</p>
-          <div class="dest-meta"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 days</span><span>Best: Apr – Oct</span></div>
-          <div class="dest-foot"><div><div class="price-from">From</div><div class="price-val">PKR 65,000</div></div>
-          <button type="button" class="btn btn-teal dest-book" data-book="Hunza Valley">Book Trip</button></div>
-        </div>
-      </article>
-
-      <article class="dest-card" data-category="city beach">
-        <div class="dest-scene">
-          <img class="rws-photo" src="https://picsum.photos/seed/travel-dubai-1/800/600" alt="Destination photo" loading="lazy" onerror="this.remove()">
-          <svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs><linearGradient id="gDubai" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset=".6" stop-color="#fdba74"/><stop offset="1" stop-color="#fb923c"/></linearGradient></defs>
-            <rect width="400" height="190" fill="url(#gDubai)"/><circle cx="70" cy="48" r="26" fill="#fff7ed"/>
-            <path d="M195 190 L205 30 L215 190 Z" fill="#7c2d12"/>
-            <rect x="120" y="95" width="34" height="95" fill="#9a3412"/><rect x="160" y="70" width="28" height="120" fill="#7c2d12"/>
-            <rect x="228" y="82" width="30" height="108" fill="#9a3412"/><rect x="266" y="110" width="38" height="80" fill="#7c2d12"/>
-            <rect x="60" y="120" width="42" height="70" fill="#9a3412"/><rect x="312" y="125" width="44" height="65" fill="#9a3412"/>
-            <g fill="#fde68a"><rect x="128" y="108" width="6" height="8"/><rect x="140" y="126" width="6" height="8"/><rect x="168" y="86" width="6" height="8"/><rect x="236" y="98" width="6" height="8"/><rect x="276" y="124" width="6" height="8"/><rect x="72" y="134" width="6" height="8"/></g>
-            <path d="M0 190 Q100 172 200 184 T400 180 L400 190 Z" fill="#0ea5e9"/>
-          </svg>
-          <span class="dest-tag">City &amp; Beach</span>
-          <span class="dest-rating"><svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>4.8</span>
-        </div>
-        <div class="dest-body">
-          <h3>Dubai</h3><p class="dest-country">United Arab Emirates</p>
-          <p>The Burj Khalifa, desert safaris at sunset, gold souks and warm Gulf beaches — all in one glittering city.</p>
-          <div class="dest-meta"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>4 days</span><span>Best: Nov – Mar</span></div>
-          <div class="dest-foot"><div><div class="price-from">From</div><div class="price-val">PKR 185,000</div></div>
-          <button type="button" class="btn btn-teal dest-book" data-book="Dubai">Book Trip</button></div>
-        </div>
-      </article>
-
-      <article class="dest-card" data-category="city">
-        <div class="dest-scene">
-          <svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs><linearGradient id="gIst" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bae6fd"/><stop offset="1" stop-color="#fef3c7"/></linearGradient></defs>
-            <rect width="400" height="190" fill="url(#gIst)"/><circle cx="52" cy="40" r="22" fill="#f59e0b"/>
-            <g fill="#115e59">
-              <rect x="150" y="118" width="110" height="52"/><path d="M150 118 Q205 62 260 118 Z"/>
-              <rect x="196" y="52" width="18" height="30"/><path d="M192 54 Q205 34 218 54 Z"/>
-              <rect x="104" y="60" width="9" height="110"/><path d="M100 62 L108.5 34 L117 62 Z"/>
-              <rect x="297" y="60" width="9" height="110"/><path d="M293 62 L301.5 34 L310 62 Z"/>
-              <path d="M118 170 L118 138 Q134 118 150 138 L150 170 Z"/><path d="M260 170 L260 138 Q276 118 292 138 L292 170 Z"/>
-            </g>
-            <g fill="#fde68a"><rect x="172" y="134" width="10" height="16" rx="5"/><rect x="200" y="134" width="10" height="16" rx="5"/><rect x="228" y="134" width="10" height="16" rx="5"/></g>
-            <path d="M0 190 Q110 168 210 182 T400 176 L400 190 Z" fill="#0ea5e9"/>
-            <path d="M40 178 l26 0 -6 8 -14 0 Z" fill="#7c2d12"/><rect x="50" y="164" width="3" height="14" fill="#7c2d12"/>
-          </svg>
-          <span class="dest-tag">City</span>
-          <span class="dest-rating"><svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>4.9</span>
-        </div>
-        <div class="dest-body">
-          <h3>Istanbul</h3><p class="dest-country">Turkiye</p>
-          <p>Where Europe meets Asia: Hagia Sophia, the Grand Bazaar and Bosphorus cruises between two continents.</p>
-          <div class="dest-meta"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 days</span><span>Best: Apr – Jun</span></div>
-          <div class="dest-foot"><div><div class="price-from">From</div><div class="price-val">PKR 245,000</div></div>
-          <button type="button" class="btn btn-teal dest-book" data-book="Istanbul">Book Trip</button></div>
-        </div>
-      </article>
-
-      <article class="dest-card" data-category="beach">
-        <div class="dest-scene">
-          <img class="rws-photo" src="https://picsum.photos/seed/travel-maldives-1/800/600" alt="Destination photo" loading="lazy" onerror="this.remove()">
-          <svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs><linearGradient id="gMal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset=".55" stop-color="#22d3ee"/><stop offset="1" stop-color="#0d9488"/></linearGradient></defs>
-            <rect width="400" height="190" fill="url(#gMal)"/><circle cx="338" cy="40" r="24" fill="#fef08a"/>
-            <ellipse cx="95" cy="46" rx="52" ry="16" fill="rgba(255,255,255,.9)"/>
-            <path d="M60 190 Q200 138 340 190 Z" fill="#fef3c7"/>
-            <g stroke="#065f46" stroke-width="7" stroke-linecap="round" fill="none"><path d="M150 168 Q146 128 132 108"/><path d="M262 172 Q268 132 282 112"/></g>
-            <g stroke="#059669" stroke-width="6" stroke-linecap="round" fill="none">
-              <path d="M132 108 Q104 92 82 102"/><path d="M132 108 Q122 82 100 76"/><path d="M132 108 Q146 82 168 80"/><path d="M132 108 Q158 96 176 108"/>
-              <path d="M282 112 Q256 94 234 104"/><path d="M282 112 Q276 86 254 78"/><path d="M282 112 Q298 88 318 88"/><path d="M282 112 Q306 102 322 114"/>
-            </g>
-            <g stroke="rgba(255,255,255,.75)" stroke-width="3" stroke-linecap="round" fill="none"><path d="M26 150 q14 -8 28 0"/><path d="M330 152 q14 -8 28 0"/><path d="M180 132 q14 -8 28 0"/></g>
-          </svg>
-          <span class="dest-tag">Beach</span>
-          <span class="dest-rating"><svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>5.0</span>
-        </div>
-        <div class="dest-body">
-          <h3>Maldives</h3><p class="dest-country">Indian Ocean</p>
-          <p>Overwater villas, glass-clear lagoons and house reefs full of turtles — the ultimate barefoot escape.</p>
-          <div class="dest-meta"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>4 days</span><span>Best: Nov – Apr</span></div>
-          <div class="dest-foot"><div><div class="price-from">From</div><div class="price-val">PKR 320,000</div></div>
-          <button type="button" class="btn btn-teal dest-book" data-book="Maldives">Book Trip</button></div>
-        </div>
-      </article>
-
-      <article class="dest-card" data-category="mountains">
-        <div class="dest-scene">
-          <svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs><linearGradient id="gMur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5f3fc"/><stop offset="1" stop-color="#ecfdf5"/></linearGradient></defs>
-            <rect width="400" height="190" fill="url(#gMur)"/><circle cx="56" cy="42" r="22" fill="#fbbf24"/>
-            <path d="M0 190 Q90 92 200 118 T400 96 L400 190 Z" fill="#059669"/>
-            <path d="M0 190 Q130 126 250 146 T400 140 L400 190 Z" fill="#065f46"/>
-            <g fill="#064e3b">
-              <path d="M70 148 l13 -34 13 34 Z"/><path d="M76 128 l7 -18 7 18 Z"/>
-              <path d="M150 158 l15 -40 15 40 Z"/><path d="M157 134 l8 -20 8 20 Z"/>
-              <path d="M300 150 l13 -34 13 34 Z"/><path d="M306 130 l7 -18 7 18 Z"/>
-              <path d="M345 164 l12 -30 12 30 Z"/>
-            </g>
-            <g><rect x="216" y="138" width="34" height="24" fill="#fff7ed"/><path d="M212 140 L233 124 L254 140 Z" fill="#b45309"/><rect x="228" y="148" width="9" height="14" fill="#92400e"/></g>
-            <path d="M0 190 Q200 172 400 184 L400 190 Z" fill="#a7f3d0"/>
-          </svg>
-          <span class="dest-tag">Mountains</span>
-          <span class="dest-rating"><svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>4.7</span>
-        </div>
-        <div class="dest-body">
-          <h3>Murree</h3><p class="dest-country">Punjab, Pakistan</p>
-          <p>Pine forests, Mall Road evenings and chairlift rides over green hills — the classic weekend getaway.</p>
-          <div class="dest-meta"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 days</span><span>Best: All year</span></div>
-          <div class="dest-foot"><div><div class="price-from">From</div><div class="price-val">PKR 38,000</div></div>
-          <button type="button" class="btn btn-teal dest-book" data-book="Murree">Book Trip</button></div>
-        </div>
-      </article>
-
-      <article class="dest-card" data-category="city">
-        <div class="dest-scene">
-          <svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs><linearGradient id="gBkk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbcfe8"/><stop offset=".6" stop-color="#fda4af"/><stop offset="1" stop-color="#fb7185"/></linearGradient></defs>
-            <rect width="400" height="190" fill="url(#gBkk)"/><circle cx="340" cy="44" r="24" fill="#fff1f2"/>
-            <g fill="#881337">
-              <path d="M200 22 L224 120 L176 120 Z"/><rect x="168" y="118" width="64" height="34"/>
-              <path d="M128 66 L146 130 L110 130 Z"/><rect x="104" y="128" width="44" height="24"/>
-              <path d="M272 66 L290 130 L254 130 Z"/><rect x="252" y="128" width="44" height="24"/>
-            </g>
-            <g fill="#fbbf24"><path d="M200 22 l4 14 h-8 Z"/><circle cx="200" cy="86" r="5"/><circle cx="128" cy="104" r="4"/><circle cx="272" cy="104" r="4"/></g>
-            <path d="M0 190 L0 158 Q60 146 110 156 T230 154 T400 150 L400 190 Z" fill="#0ea5e9"/>
-            <g><path d="M150 172 l64 0 -10 12 -44 0 Z" fill="#7c2d12"/><rect x="176" y="156" width="4" height="16" fill="#7c2d12"/><path d="M180 156 l22 8 -22 4 Z" fill="#fff7ed"/></g>
-          </svg>
-          <span class="dest-tag">City</span>
-          <span class="dest-rating"><svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>4.8</span>
-        </div>
-        <div class="dest-body">
-          <h3>Bangkok</h3><p class="dest-country">Thailand</p>
-          <p>Golden temples, floating markets, rooftop views and some of the best street food on the planet.</p>
-          <div class="dest-meta"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>4 days</span><span>Best: Nov – Feb</span></div>
-          <div class="dest-foot"><div><div class="price-from">From</div><div class="price-val">PKR 165,000</div></div>
-          <button type="button" class="btn btn-teal dest-book" data-book="Bangkok">Book Trip</button></div>
-        </div>
-      </article>
-
-    </div>
-    <p id="destCount" style="margin-top:22px; font-weight:700; color:var(--muted)" role="status" aria-live="polite">Showing all 6 destinations</p>
-  </div>
-</section>
-
-<section class="section rws-services" id="services">
-<div class="wrap">
-<div class="section-head"><span class="eyebrow">Our Services</span>
-<h2>Everything your trip needs, in one place</h2>
-<p>Six services that cover your whole journey — from the first idea to the flight home.</p></div>
-<div class="svc-grid">
-<div class="svc"><h3>Flight Booking</h3><p>Domestic and international flights at honest prices, with flexible date changes.</p></div>
-<div class="svc"><h3>Hotel &amp; Resort Stays</h3><p>Hand-checked hotels, guesthouses and resorts — from budget stays to overwater villas.</p></div>
-<div class="svc"><h3>Guided Tours</h3><p>Local guides who know the hidden viewpoints, the best food stops and the real stories.</p></div>
-<div class="svc"><h3>Visa Assistance</h3><p>Documents, appointments and applications handled for you, step by step.</p></div>
-<div class="svc"><h3>Honeymoon &amp; Family Packages</h3><p>Ready-made trips for couples and families, with rooms and pacing that suit everyone.</p></div>
-<div class="svc"><h3>24/7 On-Trip Support</h3><p>Real humans on call wherever you are — flight changes, hotel issues, anything.</p></div>
-</div>
-</div>
-</section>
-
-<!-- packages -->
-<section class="section packages" id="packages">
-  <div class="wrap">
-    <div class="section-head center">
-      <span class="eyebrow">Tour Packages</span>
-      <h2>Ready-made trips, zero planning stress</h2>
-      <p>Flights, hotels, transfers and guided experiences bundled into one honest price. No hidden charges, ever.</p>
-    </div>
-    <div class="pack-grid">
-
-      <article class="ticket">
-        <div class="ticket-head" style="background:linear-gradient(135deg,#0369a1,#0ea5e9)">
-          <h3>Northern Explorer</h3><p class="route">Islamabad → Hunza → Skardu</p>
-        </div>
-        <div class="ticket-body">
-          <div class="ticket-price"><b>PKR 145,000</b><span>per person</span></div>
-          <span class="ticket-dur"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>7 days / 6 nights</span>
-          <ul class="highlights">
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Attabad Lake boating &amp; Hussaini Bridge walk</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Baltit &amp; Altit Fort guided tours</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Shangrila Resort &amp; Upper Kachura Lake</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Private jeep, driver &amp; daily breakfast</li>
-          </ul>
-        </div>
-        <div class="ticket-foot"><button type="button" class="btn btn-outline reserve" data-package="Northern Explorer" data-dest="Hunza Valley">Reserve This Package</button></div>
-      </article>
-
-      <article class="ticket featured">
-        <div class="ticket-head" style="background:linear-gradient(135deg,#ea580c,#f97316)">
-          <span class="stamp">Most Popular</span>
-          <h3>Dubai + Maldives Duo</h3><p class="route">Dubai → Maldives island resort</p>
-        </div>
-        <div class="ticket-body">
-          <div class="ticket-price"><b>PKR 465,000</b><span>per person</span></div>
-          <span class="ticket-dur"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>8 days / 7 nights</span>
-          <ul class="highlights">
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Burj Khalifa tickets &amp; desert safari dinner</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>3 nights in an overwater villa</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Snorkelling with turtles &amp; sunset cruise</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Return flights &amp; all airport transfers</li>
-          </ul>
-        </div>
-        <div class="ticket-foot"><button type="button" class="btn btn-orange reserve" data-package="Dubai + Maldives Duo" data-dest="Maldives">Reserve This Package</button></div>
-      </article>
-
-      <article class="ticket">
-        <div class="ticket-head" style="background:linear-gradient(135deg,#115e59,#14b8a6)">
-          <h3>Istanbul Heritage</h3><p class="route">Istanbul → Cappadocia day trip</p>
-        </div>
-        <div class="ticket-body">
-          <div class="ticket-price"><b>PKR 285,000</b><span>per person</span></div>
-          <span class="ticket-dur"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>6 days / 5 nights</span>
-          <ul class="highlights">
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Hagia Sophia &amp; Blue Mosque with guide</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Bosphorus dinner cruise</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Grand Bazaar shopping walk</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Visa assistance &amp; 4-star hotel stay</li>
-          </ul>
-        </div>
-        <div class="ticket-foot"><button type="button" class="btn btn-outline reserve" data-package="Istanbul Heritage" data-dest="Istanbul">Reserve This Package</button></div>
-      </article>
-
+    <p class="results-line" id="resultsLine" aria-live="polite"></p>
+    <div class="grid" id="tripGrid"></div>
+    <div class="empty" id="emptyState">
+      <h3>No trips match that search</h3>
+      <p>Try a wider budget or a different trip type — or ask us to build a custom trip just for you.</p>
+      <button type="button" class="btn btn-ocean" id="emptyReset">Show all trips</button>
     </div>
   </div>
 </section>
 
-<section class="rws-video" id="video">
-<div class="wrap">
-<div class="section-head"><span class="eyebrow">Watch &amp; Dream</span>
-<h2>A night in the mountains</h2>
-<p>Watch a snowy mountain camp under a sky full of stars — this is the Hunza and Skardu our travellers wake up to.</p></div>
-<video controls preload="metadata" poster="https://picsum.photos/seed/travel-hero-1/800/600"><source src="https://videos.pexels.com/video-files/857195/857195-hd_1280_720_25fps.mp4" type="video/mp4">Your browser does not support the video tag.</video>
-<p style="text-align:center;color:var(--muted);margin-top:14px;font-size:.9rem">Video: Pexels — a mountain camp under the stars.</p>
-</div>
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Our Services</p>
+      <h2>Everything your trip needs, under one roof</h2>
+      <p>One call plans the whole journey — no juggling five different agents for flights, hotels, visas and transport.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc"><div class="svc-icon">🗺️</div><h3>Custom itineraries</h3><p>Trips built around your dates, pace and budget — not a fixed package you have to fit into.</p></article>
+      <article class="svc"><div class="svc-icon">👥</div><h3>Group departures</h3><p>Fixed-date group tours with like-minded travellers, a dedicated guide and great group rates.</p></article>
+      <article class="svc"><div class="svc-icon">💍</div><h3>Honeymoons</h3><p>Private, romantic and unhurried — seaside resorts, mountain lodges and memories that outlast the trip.</p></article>
+      <article class="svc"><div class="svc-icon">🛂</div><h3>Visa &amp; documentation</h3><p>We prepare your visa file properly the first time, so a paperwork error never cancels your holiday.</p></article>
+      <article class="svc"><div class="svc-icon">✈️</div><h3>Flights &amp; hotels</h3><p>Best-value airfares and handpicked stays — from family guesthouses to five-star resorts.</p></article>
+      <article class="svc"><div class="svc-icon">📱</div><h3>24/7 on-trip support</h3><p>A real person on WhatsApp while you travel — rebooking, directions, emergencies, anything.</p></article>
+    </div>
+  </div>
 </section>
 
-<!-- how it works -->
-<section class="section" style="padding-top:20px">
+<!-- COST CALCULATOR -->
+<section class="calc" id="calculator">
   <div class="wrap">
-    <div class="section-head center">
-      <span class="eyebrow">How It Works</span>
-      <h2>Booked in three easy steps</h2>
+    <div class="sec-head">
+      <p class="eyebrow" style="color:var(--sun2)">Trip cost calculator</p>
+      <h2>Know the full trip cost before you book</h2>
+      <p>Pick a trip, add your travellers, and see the honest total — including the group discount. No hidden charges, ever.</p>
     </div>
-    <div class="steps">
-      <div class="step">
-        <div class="step-num" style="background:linear-gradient(140deg,var(--sky),#38bdf8)">1</div>
-        <h3>Pick your escape</h3>
-        <p>Choose a destination or a ready-made package, then tell us your dates and how many people are travelling.</p>
+    <div class="calc-grid">
+      <div class="calc-card">
+        <div class="field"><label for="tcTrip">Choose a trip</label><select id="tcTrip"></select></div>
+        <div class="field"><label for="tcAdults">Adults — <output id="tcAdultsOut">2</output></label><input type="range" id="tcAdults" min="1" max="10" step="1" value="2" style="width:100%"></div>
+        <div class="field"><label for="tcKids">Children (under 12, half price) — <output id="tcKidsOut">0</output></label><input type="range" id="tcKids" min="0" max="6" step="1" value="0" style="width:100%"></div>
+        <div class="field"><label for="tcRoom">Room type</label><select id="tcRoom"><option value="1">Standard (included)</option><option value="1.25">Deluxe (+25%)</option><option value="1.6">Premium (+60%)</option></select></div>
+        <p style="color:var(--muted);font-size:.9rem">Groups of 6+ adults get a 10% discount automatically. Children under 5 travel free on Pakistan tours.</p>
       </div>
-      <div class="step">
-        <div class="step-num" style="background:linear-gradient(140deg,var(--orange),#fb923c)">2</div>
-        <h3>We plan everything</h3>
-        <p>Our travel designers arrange flights, hotels, transfers and experiences, and send your full itinerary for approval.</p>
-      </div>
-      <div class="step">
-        <div class="step-num" style="background:linear-gradient(140deg,var(--teal),#2dd4bf)">3</div>
-        <h3>Pack &amp; go</h3>
-        <p>Pay securely, receive your e-tickets and vouchers, and travel with 24/7 support in your pocket.</p>
+      <div class="calc-result">
+        <span class="lbl">Estimated total for your group</span>
+        <div class="big" id="tcTotal">PKR 130,000</div>
+        <p id="tcPerPerson">PKR 65,000 per person · Hunza Valley, 5 days</p>
+        <div class="calc-rows">
+          <div><span>Adults</span><b id="tcAdultCost">PKR 130,000</b></div>
+          <div><span>Children</span><b id="tcKidCost">PKR 0</b></div>
+          <div><span>Group discount (6+ adults)</span><b id="tcDiscount">PKR 0</b></div>
+        </div>
+        <a class="btn btn-ghost" href="#book" style="margin-top:26px;width:100%">Book this trip →</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- booking -->
-<section class="section booking" id="booking">
+<!-- ITINERARY TABS -->
+<section class="itin" id="itinerary">
   <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Book Your Trip</span>
-      <h2>Start your next adventure today</h2>
-      <p>Fill in the form and our team will confirm availability and final pricing within 2 working hours.</p>
+    <div class="sec-head">
+      <p class="eyebrow">Day by day</p>
+      <h2>What a WanderLust trip actually looks like</h2>
+      <p>Real day-by-day plans from our most-loved trips — so you know exactly what you're signing up for.</p>
     </div>
-    <div class="booking-grid">
+    <div class="tabs" role="tablist" aria-label="Choose a trip itinerary">
+      <button type="button" class="active" data-itin="hunza">Hunza Valley · 5 Days</button>
+      <button type="button" data-itin="maldives">Maldives · 5 Days</button>
+      <button type="button" data-itin="dubai">Dubai · 4 Days</button>
+    </div>
+    <div class="itin-panel" id="itinPanel"></div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="video-sec" id="video">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow">Watch &amp; Wander</p>
+      <h2>Sixty seconds in the mountains</h2>
+      <p>A short film from one of our Hunza departures — the peaks, the roads and the light that make travellers come back year after year.</p>
+    </div>
+    <video controls preload="metadata" poster="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?auto=format&fit=crop&w=1600&q=80"><source src="https://assets.mixkit.co/videos/51689/51689-1080.mp4" type="video/mp4">Your browser does not support the video tag.</video>
+    <p class="video-cap">Video: Mixkit — a snowy peak in the high mountains.</p>
+  </div>
+</section>
+
+<!-- WHY + TESTIMONIALS -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Why WanderLust</p>
+      <h2>The difference is in the details</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why"><div class="n">01</div><h3>Small groups only</h3><p>Max 14 travellers per departure — never a 50-person bus.</p></div>
+      <div class="why"><div class="n">02</div><h3>Handpicked stays</h3><p>Every hotel and guesthouse is visited by our team first.</p></div>
+      <div class="why"><div class="n">03</div><h3>Honest pricing</h3><p>What's included is written in plain words. No surprise charges.</p></div>
+      <div class="why"><div class="n">04</div><h3>Local guides</h3><p>Guides who grew up where you're going — not reading from a script.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="testi" id="testimonials">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Traveller stories</p>
+      <h2>They went. They came back. They told everyone.</h2>
+    </div>
+    <div class="testi-grid">
+      <article class="testi-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>“Our Hunza trip was flawless from start to finish. The guide knew every viewpoint, the hotels were lovely, and our driver felt like family by day two.”</blockquote>
+        <div class="testi-who"><span class="avatar" style="background:var(--ocean)">HM</span><div><strong>Hassan &amp; Maryam</strong><span>Hunza Valley, April 2026</span></div></div>
+      </article>
+      <article class="testi-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>“We booked the Dubai and Maldives duo for our honeymoon. One call planned everything — flights, resorts, transfers. We just showed up and enjoyed it.”</blockquote>
+        <div class="testi-who"><span class="avatar" style="background:var(--sun)">SK</span><div><strong>Sara &amp; Kamran</strong><span>Dubai + Maldives, February 2026</span></div></div>
+      </article>
+      <article class="testi-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>“Our flight was delayed and the team rebooked our hotel and airport pickup at midnight without us even asking. That is why we travel with WanderLust.”</blockquote>
+        <div class="testi-who"><span class="avatar" style="background:var(--teal)">MB</span><div><strong>Maryam B.</strong><span>Istanbul, October 2025</span></div></div>
+      </article>
+    </div>
+    <p class="sample-note">Sample reviews shown to demonstrate the design of this demo website.</p>
+  </div>
+</section>
+
+<!-- WHAT'S INCLUDED -->
+<section class="included" id="included">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What's Included In Your Website</p>
+      <h2>Everything a travel business needs online</h2>
+      <p>This demo shows the full feature set your own website would include — built fast, mobile-first and ready to take bookings from day one.</p>
+    </div>
+    <div class="inc-grid">
+      <div class="inc"><span class="tick">✓</span><div><b>Trip finder with filters</b><span>Visitors find trips by destination, type, budget and length in seconds.</span></div></div>
+      <div class="inc"><span class="tick">✓</span><div><b>Trip cost calculator</b><span>Honest totals by travellers and room type — with the group discount shown.</span></div></div>
+      <div class="inc"><span class="tick">✓</span><div><b>Day-by-day itinerary tabs</b><span>Real plans that answer the first question every traveller asks: what will we do?</span></div></div>
+      <div class="inc"><span class="tick">✓</span><div><b>Booking form with confirmation</b><span>Bookings arrive with the trip, date and group size already filled in.</span></div></div>
+      <div class="inc"><span class="tick">✓</span><div><b>Trust signals &amp; sample reviews</b><span>Traveller numbers, ratings and stories that make first-time bookers confident.</span></div></div>
+      <div class="inc"><span class="tick">✓</span><div><b>Blog, video &amp; map</b><span>Guides, a destination film and your office on Google Maps, all in one place.</span></div></div>
+      <div class="inc"><span class="tick">✓</span><div><b>Newsletter signup</b><span>New departures and early-bird offers land in subscribers' inboxes first.</span></div></div>
+      <div class="inc"><span class="tick">✓</span><div><b>Share buttons &amp; WhatsApp</b><span>One tap to share a trip or start a WhatsApp chat with your travel expert.</span></div></div>
+      <div class="inc"><span class="tick">✓</span><div><b>Mobile-first &amp; SEO ready</b><span>Fast on phones, with meta tags and Open Graph previews built in.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" style="background:var(--sand)">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Travel Journal</p>
+      <h2>Guides from people who have actually been there</h2>
+      <p>Packing lists, budgets and honest advice from our guides and travellers.</p>
+    </div>
+    <div class="blog-grid">
+      <article class="post"><div class="thumb"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1600&q=80" alt="Snow-capped mountain peak above the clouds" loading="lazy"></div><div class="body"><span class="date">Dec 18, 2026</span><h3>Hunza in 5 Days: The Perfect First Trip</h3><p>Karimabad, Attabad Lake, Passu Cones and the best time to go — the complete first-timer's plan, with honest costs.</p></div></article>
+      <article class="post"><div class="thumb"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1600&q=80" alt="Dubai skyline at dusk" loading="lazy"></div><div class="body"><span class="date">Dec 09, 2026</span><h3>Dubai on a Budget: 7 Money-Saving Tips</h3><p>Free viewpoints, metro hacks and where to eat well for less — how to enjoy Dubai without the big bill.</p></div></article>
+      <article class="post"><div class="thumb"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80" alt="Turquoise beach with white sand" loading="lazy"></div><div class="body"><span class="date">Nov 28, 2026</span><h3>Maldives Without the Luxury Price Tag</h3><p>Local islands, guesthouses and speedboats — the Maldives is far more affordable than the brochures suggest.</p></div></article>
+    </div>
+    <div class="share">
+      <span>Share this page:</span>
+      <a class="fb" href="https://www.facebook.com/sharer/sharer.php?u=https://ruffy-web-studio.github.io/ruffy-web-studio-website/" target="_blank" rel="noopener">Facebook</a>
+      <a class="x" href="https://twitter.com/intent/tweet?text=WanderLust%20Travels%20%E2%80%94%20Tours%2C%20Honeymoons%20%26%20Group%20Trips" target="_blank" rel="noopener">X</a>
+      <a class="wa" href="https://wa.me/?text=WanderLust%20Travels%20%E2%80%94%20Tours%2C%20Honeymoons%20%26%20Group%20Trips" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="book-grid">
       <div class="book-card">
-        <h3>Trip booking form</h3>
-        <p class="sub">No payment needed now — this reserves your spot while we check availability.</p>
-        <form id="bookingForm" novalidate>
+        <p class="eyebrow">Book your trip</p>
+        <h2>Reserve your seats</h2>
+        <p>Pick a trip and a departure date. We will confirm availability and your seats within one working day — no payment needed to enquire.</p>
+        <div class="form-error" id="formError" role="alert"></div>
+        <form id="bookForm" novalidate>
           <div class="form-grid">
-            <div class="field full">
-              <label for="bkName">Full name</label>
-              <input type="text" id="bkName" placeholder="e.g. Ahmed Khan" autocomplete="name">
-            </div>
-            <div class="field">
-              <label for="bkDest">Destination</label>
-              <select id="bkDest">
-                <option value="">Select a destination</option>
-                <option>Hunza Valley</option><option>Dubai</option><option>Istanbul</option>
-                <option>Maldives</option><option>Murree</option><option>Bangkok</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="bkPackage">Package (optional)</label>
-              <select id="bkPackage">
-                <option value="">Custom trip</option>
-                <option>Northern Explorer</option>
-                <option>Dubai + Maldives Duo</option>
-                <option>Istanbul Heritage</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="bkDate">Travel date</label>
-              <input type="date" id="bkDate">
-            </div>
-            <div class="field">
-              <label for="bkTravellers">Number of travellers</label>
-              <div class="stepper">
-                <button type="button" id="minusBtn" aria-label="Remove a traveller">−</button>
-                <input type="number" id="bkTravellers" value="2" min="1" max="20" inputmode="numeric">
-                <button type="button" id="plusBtn" aria-label="Add a traveller">+</button>
-              </div>
-            </div>
-            <div class="field full">
-              <label for="bkEmail">Email address</label>
-              <input type="email" id="bkEmail" placeholder="you@example.com" autocomplete="email">
-            </div>
+            <div class="field"><label for="fName">Your name *</label><input id="fName" type="text" placeholder="Full name" autocomplete="name"></div>
+            <div class="field"><label for="fPhone">Phone / WhatsApp *</label><input id="fPhone" type="tel" placeholder="03xx xxxxxxx" autocomplete="tel"></div>
+            <div class="field full"><label for="fEmail">Email address</label><input id="fEmail" type="email" placeholder="you@example.com" autocomplete="email"></div>
+            <div class="field full"><label for="fTrip">Trip *</label><select id="fTrip"></select></div>
+            <div class="field"><label for="fDate">Departure date *</label><input id="fDate" type="date"></div>
+            <div class="field"><label for="fTravellers">Travellers *</label><select id="fTravellers"><option value="">Select</option><option>1 traveller</option><option>2 travellers</option><option>3 travellers</option><option>4 travellers</option><option>5 travellers</option><option>6+ travellers</option></select></div>
+            <div class="field full"><label for="fMsg">Anything we should know?</label><textarea id="fMsg" placeholder="e.g. One traveller needs a vegetarian meal, and we'd like a room with a lake view if possible."></textarea></div>
           </div>
-          <div class="form-error" id="formError" role="alert"></div>
-          <button class="btn btn-orange" type="submit" style="width:100%; margin-top:20px; font-size:1.05rem">
-            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg>
-            Request My Booking
-          </button>
-          <div class="confirm" id="confirmBox" role="status" aria-live="polite">
-            <h4><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Booking request received!</h4>
-            <p id="confirmText"></p>
-            <span class="ref" id="confirmRef"></span>
-          </div>
+          <button type="submit" class="btn btn-sun submit-btn">Request my booking</button>
         </form>
+        <div class="confirm" id="confirmBox" aria-live="polite">
+          <div class="confirm-icon">✓</div>
+          <h3>Booking requested — thank you!</h3>
+          <p id="confirmText"></p>
+          <div class="confirm-summary" id="confirmSummary"></div>
+          <button type="button" class="btn btn-outline" id="bookAnother">Book another trip</button>
+        </div>
       </div>
-
-      <aside class="summary" aria-label="Trip summary">
-        <h3>Your trip summary</h3>
-        <div class="sum-row"><span>Destination</span><b id="sumDest">Not selected yet</b></div>
-        <div class="sum-row"><span>Package</span><b id="sumPackage">Custom trip</b></div>
-        <div class="sum-row"><span>Travel date</span><b id="sumDate">Pick a date</b></div>
-        <div class="sum-row"><span>Travellers</span><b id="sumTravellers">2 people</b></div>
-        <div class="sum-row"><span>Price per person</span><b id="sumPerPerson">—</b></div>
-        <div class="sum-total"><span>Estimated total</span><b id="sumTotal">—</b></div>
-        <p class="note">Estimate based on our starting prices. Your confirmed quote may vary with dates, hotel choice and flight availability — we always confirm before you pay anything.</p>
+      <aside class="side-card">
+        <h3>Prefer to talk first?</h3>
+        <p>Call or message us and a real travel expert — not a bot — will help you choose the right trip.</p>
+        <div class="contact-row"><div><strong>+92 51 555 2026</strong><span>Mon – Sat, 9:00 AM – 7:00 PM</span></div></div>
+        <div class="contact-row"><div><strong>hello@wanderlusttravels.example</strong><span>We reply within one working day</span></div></div>
+        <div class="contact-row"><div><strong>Blue Area, Islamabad</strong><span>Office 7, 2nd Floor, Jinnah Avenue</span></div></div>
+        <div class="side-note">💡 <strong>First time travelling with us?</strong> Ask about our early-bird discount — book 60 days ahead and save on selected departures.</div>
       </aside>
     </div>
   </div>
 </section>
 
-<!-- testimonials -->
-<section class="section" id="reviews">
+<!-- MAP -->
+<section class="map-sec" id="map">
   <div class="wrap">
-    <div class="section-head center">
-      <span class="eyebrow">Traveller Reviews</span>
-      <h2>Stories from the road</h2>
-      <p>Real trips, real travellers. Here is what a few of them said when they got home.</p>
-    </div>
-    <div class="testi-grid">
-      <article class="testi">
-        <div class="stars" aria-label="5 out of 5 stars">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
-        </div>
-        <blockquote>"Our Hunza trip was flawless from start to finish. The jeep, the hotels, even the chai stops — everything was planned. Attabad Lake at sunrise is something I will never forget."</blockquote>
-        <div class="testi-who"><span class="avatar" style="background:linear-gradient(140deg,var(--sky),var(--teal))">AR</span><div><b>Ayesha Raza</b><span>Hunza Valley, April 2026</span></div></div>
-      </article>
-      <article class="testi">
-        <div class="stars" aria-label="5 out of 5 stars">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
-        </div>
-        <blockquote>"We booked the Dubai and Maldives duo for our honeymoon. One booking, zero stress. The overwater villa and the desert safari dinner were worth every rupee."</blockquote>
-        <div class="testi-who"><span class="avatar" style="background:linear-gradient(140deg,var(--orange),#fbbf24)">BS</span><div><b>Bilal &amp; Sana Sheikh</b><span>Dubai + Maldives, February 2026</span></div></div>
-      </article>
-      <article class="testi">
-        <div class="stars" aria-label="5 out of 5 stars">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="19" height="19" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
-        </div>
-        <blockquote>"Travelling with three kids sounded scary, but the Istanbul package made it easy — family rooms, a patient guide, and help on WhatsApp whenever we needed it."</blockquote>
-        <div class="testi-who"><span class="avatar" style="background:linear-gradient(140deg,var(--teal),#2dd4bf)">FM</span><div><b>Fatima Malik</b><span>Istanbul Heritage, June 2026</span></div></div>
-      </article>
-    </div>
+    <div class="sec-head"><p class="eyebrow">Find us</p><h2>Visit our Islamabad office</h2></div>
+    <iframe title="WanderLust Travels office on Google Maps — Blue Area, Islamabad" src="https://www.google.com/maps?q=Blue%20Area%2C%20Islamabad&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
   </div>
 </section>
 
-<section class="rws-blog" id="blog">
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">From the Blog</p>
-<h2>Latest News &amp; Tips</h2>
-<p>Helpful reads from our team — updated regularly.</p></div>
-<div class="rws-blog-grid"><article class="rws-post"><div class="thumb" style="padding:0"><img src="https://picsum.photos/seed/travel-blog-1/800/600" alt="Hunza in 5 Days: The Perfect First Trip" loading="lazy"></div><div class="body"><span class="date">Dec 20, 2026</span><h3>Hunza in 5 Days: The Perfect First Trip</h3><p>Attabad Lake, Baltit Fort and the Karakoram Highway — a relaxed 5-day plan for first-time visitors to Hunza.</p></div></article><article class="rws-post"><div class="thumb" style="padding:0"><img src="https://picsum.photos/seed/travel-blog-2/800/600" alt="Dubai on a Budget: 7 Money-Saving Tips" loading="lazy"></div><div class="body"><span class="date">Dec 11, 2026</span><h3>Dubai on a Budget: 7 Money-Saving Tips</h3><p>Metro passes, free beaches, souk bargaining and the best-value months to fly — Dubai without the big bill.</p></div></article><article class="rws-post"><div class="thumb" style="background:linear-gradient(135deg,#115e59,#14b8a6)">Packing Guide</div><div class="body"><span class="date">Dec 02, 2026</span><h3>What to Pack for Istanbul in Spring</h3><p>Layers, comfortable shoes and a small day bag — the spring packing list that keeps you ready for anything.</p></div></article></div>
-</div>
-</section>
-<!-- newsletter -->
-<section class="newsletter">
+<!-- NEWSLETTER -->
+<section class="news">
   <div class="wrap">
     <div class="news-card">
-      <svg style="position:absolute;left:-30px;bottom:-40px;opacity:.22" width="300" height="200" viewBox="0 0 300 200" aria-hidden="true"><circle cx="90" cy="150" r="85" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="4 10"/><path d="M30 60 C 110 10, 200 90, 280 30" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="4 10"/></svg>
-      <h2>Get travel deals in your inbox</h2>
-      <p>Join 8,000+ travellers receiving one email a week with flight sales, new packages and members-only discounts. No spam, unsubscribe anytime.</p>
+      <h2 style="font-size:clamp(1.6rem,3.4vw,2.2rem)">New departures, first in your inbox</h2>
+      <p>Join 8,000+ travellers getting new trips, early-bird offers and honest travel guides — one email a week, no spam.</p>
       <form class="news-form" id="newsForm" novalidate>
-        <input type="email" id="newsEmail" placeholder="Enter your email address" aria-label="Email address" autocomplete="email">
-        <button class="btn" type="submit">Subscribe</button>
+        <input type="email" id="newsEmail" placeholder="Your email address" aria-label="Email address" required>
+        <button class="news-btn" type="submit">Subscribe</button>
       </form>
-      <p class="news-msg" id="newsMsg" role="status" aria-live="polite"></p>
+      <p class="news-msg" id="newsMsg" aria-live="polite"></p>
     </div>
   </div>
 </section>
+</main>
 
-<section class="rws-included" id="whats-included">
-<div class="wrap">
-<div class="section-head"><p class="eyebrow">What You Get</p>
-<h2>What's Included In Your Website</h2>
-<p>Every website from Ruffy Web Studio comes with all of this included — no extras, no hidden costs.</p></div>
-<div class="inc-grid"><div class="rws-inc"><span class="tick">&#10003;</span><div><b>Fully Responsive Design</b><span>Looks perfect on phones, tablets and desktops — no pinching or zooming.</span></div></div><div class="rws-inc"><span class="tick">&#10003;</span><div><b>Blog Integration</b><span>A built-in blog so you can post news, tips and updates any time.</span></div></div><div class="rws-inc"><span class="tick">&#10003;</span><div><b>Social Media Sharing</b><span>One-tap share buttons for Facebook, X, WhatsApp and Instagram on every page.</span></div></div><div class="rws-inc"><span class="tick">&#10003;</span><div><b>Google Maps Integration</b><span>Your location on an interactive map, so customers can find you in one tap.</span></div></div><div class="rws-inc"><span class="tick">&#10003;</span><div><b>Custom Contact Form</b><span>A contact form with instant confirmation, so no enquiry ever gets lost.</span></div></div><div class="rws-inc"><span class="tick">&#10003;</span><div><b>E-Commerce & Online Booking</b><span>Sell products or take bookings online, right from your website.</span></div></div><div class="rws-inc"><span class="tick">&#10003;</span><div><b>Free SEO</b><span>Titles, descriptions and social tags set up so Google can find you.</span></div></div><div class="rws-inc"><span class="tick">&#10003;</span><div><b>Speed Optimization</b><span>Light, fast-loading pages that keep visitors — and Google — happy.</span></div></div><div class="rws-inc"><span class="tick">&#10003;</span><div><b>User-Friendly Admin Panel</b><span>Update text, photos and prices yourself — no coding needed.</span></div></div><div class="rws-inc"><span class="tick">&#10003;</span><div><b>Theme Customization</b><span>Colours, fonts and layout matched to your brand.</span></div></div><div class="rws-inc"><span class="tick">&#10003;</span><div><b>24/7 Support</b><span>Help whenever you need it, day or night.</span></div></div><div class="rws-inc"><span class="tick">&#10003;</span><div><b>Newsletter & Opt-In</b><span>Collect emails and keep customers coming back with updates and offers.</span></div></div></div>
-<div class="rws-share"><span>Share this page:</span><a class="fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-travel.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8V11H8v3h2.5v7z"/></svg> Facebook</a><a class="x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-travel.html&amp;text=WanderLust%20Travels%20%E2%80%94%20Tours%2C%20Holidays%20%26%20Trip%20Booking" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.7 3H21l-7.3 8.3L22.2 21h-6.7l-5.2-6.3L4.3 21H1l7.8-8.9L1.8 3h6.9l4.7 5.7zm-1.2 16h1.9L7.1 4.9H5.1z"/></svg> X</a><a class="wa" href="https://wa.me/?text=WanderLust%20Travels%20%E2%80%94%20Tours%2C%20Holidays%20%26%20Trip%20Booking%20https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-travel.html" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 5.9L4 29l8.3-1.5c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.2c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.9.9.9-4.8-.2-.4C5.4 17.9 5 16.5 5 15 5 9 9.9 4.8 16 4.8S27 9 27 15s-4.9 10.2-11 10.2zm6.2-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.2 1.5.2 2 .1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.7-.4z"/></svg> WhatsApp</a><a class="ig" href="https://www.instagram.com/ruffy_web_studio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-10.5a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg> Instagram</a></div>
-</div>
-</section>
-<!-- footer -->
-<footer id="contact">
-  <div class="rws-foot-map"><iframe src="https://www.google.com/maps?q=Blue%20Area%2C%20Islamabad&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map — Blue Area, Islamabad" allowfullscreen></iframe></div>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <a class="logo" href="#top" aria-label="WanderLust Travels home">
-          <span class="logo-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="2"/><path d="M15.5 8.5 13 13l-4.5 2.5L11 11z" fill="#fde68a"/></svg></span>
-          <span class="logo-name">Wander<em>Lust</em><span class="logo-sub" style="color:#7dd3fc">Travels</span></span>
-        </a>
-        <p class="foot-about">A travel agency crafting unforgettable journeys across Pakistan and the world since 2011.</p>
-      </div>
-      <div>
-        <h4>Destinations</h4>
-        <ul>
-          <li><a href="#destinations">Hunza Valley</a></li>
-          <li><a href="#destinations">Dubai</a></li>
-          <li><a href="#destinations">Istanbul</a></li>
-          <li><a href="#destinations">Maldives</a></li>
-          <li><a href="#destinations">Murree &amp; Bangkok</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="#packages">Tour Packages</a></li>
-          <li><a href="#booking">Book a Trip</a></li>
-          <li><a href="#reviews">Traveller Reviews</a></li>
-          <li><a href="#destinations">All Destinations</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contact Us</h4>
-        <ul class="foot-contact">
-          <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Blue Area, Islamabad, Pakistan</li>
-          <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.1-.45c.9.34 1.85.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>+92 51 844 2026</li>
-          <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>hello@wanderlusttravels.example</li>
-          <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Mon–Sat, 9 AM – 9 PM</li>
-        </ul>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <a class="logo" href="#home"><span class="logo-mark">✈️</span><span><span class="logo-name">Wander<em>Lust</em></span><span class="logo-sub">Travels</span></span></a>
+      <p class="foot-about">WanderLust Travels builds handcrafted tours from Islamabad to the world's most beautiful places — small groups, honest prices, 24/7 support.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul class="foot-links"><li><a href="#trips">Featured Trips</a></li><li><a href="#services">Our Services</a></li><li><a href="#itinerary">Itineraries</a></li><li><a href="#blog">Travel Journal</a></li><li><a href="#book">Book a Trip</a></li></ul>
+    </div>
+    <div>
+      <h4>Popular Trips</h4>
+      <ul class="foot-links"><li><a href="#trips">Hunza Valley</a></li><li><a href="#trips">Skardu Explorer</a></li><li><a href="#trips">Dubai City Escape</a></li><li><a href="#trips">Maldives Island Resort</a></li><li><a href="#trips">Istanbul Heritage</a></li></ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <div class="foot-contact">
+        <span>📍 Blue Area, Islamabad</span>
+        <span>📞 +92 51 555 2026</span>
+        <a href="mailto:hello@wanderlusttravels.example">✉️ hello@wanderlusttravels.example</a>
+        <span>🕘 Mon – Sat, 9:00 AM – 7:00 PM</span>
       </div>
     </div>
-<div class="rws-studio"><a href="https://www.fiverr.com/ruffy_web_studi/build-a-fast-mobile-friendly-business-website" target="_blank" rel="noopener">Hire Me on Fiverr</a><a href="mailto:ruffy18121618@gmail.com">ruffy18121618@gmail.com</a><a href="https://www.instagram.com/ruffy_web_studio" target="_blank" rel="noopener">@ruffy_web_studio</a><a href="https://wa.me/923053702871" target="_blank" rel="noopener">WhatsApp</a><a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/" target="_blank" rel="noopener">Ruffy Web Studio</a></div>
-    <div class="foot-bottom">
-      <span>© 2026 WanderLust Travels. All rights reserved.</span>
-      <span><a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/" target="_blank" rel="noopener" style="color:#fde68a">Demo Website By Ruffy Web Studio</a></span>
-    </div>
+  </div>
+  <div class="wrap studio-strip">
+    <span>Demo Website By Ruffy Web Studio</span>
+    <a href="https://www.fiverr.com/ruffy_web_studi/build-a-fast-mobile-friendly-business-website" target="_blank" rel="noopener">Hire Me on Fiverr</a>
+    <a href="mailto:ruffy18121618@gmail.com">ruffy18121618@gmail.com</a>
+    <a href="https://www.instagram.com/ruffy_web_studio" target="_blank" rel="noopener">Instagram @ruffy_web_studio</a>
+    <a href="https://wa.me/923053702871" target="_blank" rel="noopener">WhatsApp +92 305 3702871</a>
+    <a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/" target="_blank" rel="noopener">Official Website</a>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 WanderLust Travels — Demo Website By Ruffy Web Studio. Trip prices and reviews shown are samples for design purposes.</span>
+    <a href="#home">Back to top ↑</a>
   </div>
 </footer>
 
-<button class="to-top" id="toTop" aria-label="Back to top">
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-</button>
-
 <script>
-(function(){
-  "use strict";
-  var PRICES = {
-    "Hunza Valley": 65000, "Dubai": 185000, "Istanbul": 245000,
-    "Maldives": 320000, "Murree": 38000, "Bangkok": 165000,
-    "Northern Explorer": 145000, "Dubai + Maldives Duo": 465000, "Istanbul Heritage": 285000
-  };
-  function fmt(n){ return "PKR " + n.toLocaleString("en-PK"); }
-  function $(id){ return document.getElementById(id); }
-  function niceDate(v){
-    if(!v) return "";
-    var d = new Date(v + "T00:00:00");
-    return d.toLocaleDateString("en-GB", { weekday:"short", day:"numeric", month:"long", year:"numeric" });
-  }
-  var today = new Date(); today.setHours(0,0,0,0);
-  var todayStr = today.toISOString().slice(0,10);
-  ["searchDate","bkDate"].forEach(function(id){ var el=$(id); if(el) el.min = todayStr; });
-
-  /* mobile menu */
-  var burger = $("burger"), mobileMenu = $("mobileMenu");
-  burger.addEventListener("click", function(){
-    var open = mobileMenu.classList.toggle("open");
-    burger.setAttribute("aria-expanded", open ? "true" : "false");
-    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-  });
-  mobileMenu.querySelectorAll("a").forEach(function(a){
-    a.addEventListener("click", function(){ mobileMenu.classList.remove("open"); burger.setAttribute("aria-expanded","false"); });
-  });
-
-  /* destination filters */
-  var filterBtns = document.querySelectorAll(".filters button");
-  var cards = document.querySelectorAll(".dest-card");
-  var destCount = $("destCount");
-  function applyFilter(f){
-    var shown = 0;
-    cards.forEach(function(card){
-      var cats = (card.getAttribute("data-category") || "").split(" ");
-      var match = f === "all" || cats.indexOf(f) !== -1;
-      card.classList.toggle("hide", !match);
-      if(match) shown++;
-    });
-    destCount.textContent = f === "all"
-      ? "Showing all " + shown + " destinations"
-      : "Showing " + shown + " " + f + (shown === 1 ? " destination" : " destinations");
-  }
-  filterBtns.forEach(function(btn){
-    btn.addEventListener("click", function(){
-      filterBtns.forEach(function(b){ b.classList.remove("active"); });
-      btn.classList.add("active");
-      applyFilter(btn.getAttribute("data-filter"));
-    });
-  });
-
-  /* booking summary */
-  var bkDest = $("bkDest"), bkPackage = $("bkPackage"), bkDate = $("bkDate"), bkTravellers = $("bkTravellers");
-  function travellers(){ var n = parseInt(bkTravellers.value, 10); if(isNaN(n) || n < 1) n = 1; if(n > 20) n = 20; return n; }
-  function updateSummary(){
-    var dest = bkDest.value, pack = bkPackage.value, n = travellers();
-    $("sumDest").textContent = dest || "Not selected yet";
-    $("sumPackage").textContent = pack || "Custom trip";
-    $("sumDate").textContent = bkDate.value ? niceDate(bkDate.value) : "Pick a date";
-    $("sumTravellers").textContent = n + (n === 1 ? " person" : " people");
-    var per = pack ? PRICES[pack] : (dest ? PRICES[dest] : null);
-    if(per){
-      $("sumPerPerson").textContent = fmt(per);
-      $("sumTotal").textContent = fmt(per * n);
-    } else {
-      $("sumPerPerson").textContent = "—";
-      $("sumTotal").textContent = "—";
-    }
-  }
-  [bkDest, bkPackage, bkDate, bkTravellers].forEach(function(el){
-    el.addEventListener("input", updateSummary);
-    el.addEventListener("change", updateSummary);
-  });
-  $("minusBtn").addEventListener("click", function(){ bkTravellers.value = Math.max(1, travellers() - 1); updateSummary(); });
-  $("plusBtn").addEventListener("click", function(){ bkTravellers.value = Math.min(20, travellers() + 1); updateSummary(); });
-  updateSummary();
-
-  function goToBooking(dest, pack){
-    if(dest) bkDest.value = dest;
-    if(pack !== undefined) bkPackage.value = pack;
-    updateSummary();
-    document.getElementById("booking").scrollIntoView({ behavior:"smooth" });
-    setTimeout(function(){ $("bkName").focus({ preventScroll:true }); }, 650);
-  }
-  document.querySelectorAll("[data-book]").forEach(function(btn){
-    btn.addEventListener("click", function(){ goToBooking(btn.getAttribute("data-book"), ""); });
-  });
-  document.querySelectorAll(".reserve").forEach(function(btn){
-    btn.addEventListener("click", function(){ goToBooking(btn.getAttribute("data-dest"), btn.getAttribute("data-package")); });
-  });
-
-  /* hero search strip */
-  var tripType = "Holiday";
-  document.querySelectorAll(".search-tabs button").forEach(function(btn){
-    btn.addEventListener("click", function(){
-      document.querySelectorAll(".search-tabs button").forEach(function(b){ b.classList.remove("active"); });
-      btn.classList.add("active");
-      tripType = btn.getAttribute("data-trip");
-    });
-  });
-  $("searchForm").addEventListener("submit", function(e){
-    e.preventDefault();
-    var dest = $("searchDest").value, date = $("searchDate").value, n = $("searchTravellers").value;
-    var note = $("searchNote");
-    if(dest){
-      note.textContent = "Great choice — " + dest + " trips from " + fmt(PRICES[dest]) + " per person. We have filled the booking form for you below.";
-      bkTravellers.value = n;
-      if(date) bkDate.value = date;
-      goToBooking(dest, "");
-    } else {
-      note.textContent = "Showing our most loved " + tripType.toLowerCase() + " destinations for " + n + (n === "1" ? " traveller" : " travellers") + " — pick one to start booking.";
-      document.getElementById("destinations").scrollIntoView({ behavior:"smooth" });
-    }
-  });
-
-  /* booking form */
-  $("bookingForm").addEventListener("submit", function(e){
-    e.preventDefault();
-    var name = $("bkName").value.trim(), email = $("bkEmail").value.trim();
-    var dest = bkDest.value, pack = bkPackage.value, date = bkDate.value, n = travellers();
-    var err = $("formError"), confirmBox = $("confirmBox");
-    var problems = [];
-    if(name.length < 2) problems.push("your full name");
-    if(!dest) problems.push("a destination");
-    if(!date) problems.push("a travel date");
-    else if(date < todayStr) problems.push("a travel date in the future");
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) problems.push("a valid email address");
-    if(problems.length){
-      err.textContent = "Almost there — please add " + problems.join(", ") + ".";
-      err.classList.add("show");
-      confirmBox.classList.remove("show");
-      err.scrollIntoView({ behavior:"smooth", block:"center" });
-      return;
-    }
-    err.classList.remove("show");
-    var per = pack ? PRICES[pack] : PRICES[dest];
-    var ref = "WL-" + Math.random().toString(36).slice(2, 8).toUpperCase();
-    $("confirmText").textContent =
-      "Thank you, " + name.split(" ")[0] + "! Your " + (pack ? pack + " package" : "trip") + " to " + dest +
-      " for " + n + (n === 1 ? " traveller" : " travellers") + " on " + niceDate(date) +
-      " is reserved. Estimated total: " + fmt(per * n) + ". We will email your confirmation and itinerary to " + email + " within 2 working hours.";
-    $("confirmRef").textContent = "Booking reference: " + ref;
-    confirmBox.classList.add("show");
-    confirmBox.scrollIntoView({ behavior:"smooth", block:"center" });
-  });
-
-  /* newsletter */
-  $("newsForm").addEventListener("submit", function(e){
-    e.preventDefault();
-    var email = $("newsEmail").value.trim(), msg = $("newsMsg");
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
-      msg.textContent = "Please enter a valid email address so we can send your travel deals.";
-      msg.className = "news-msg err";
-      return;
-    }
-    msg.textContent = "You are in! Travel deals will land in " + email + " every Friday. Welcome aboard.";
-    msg.className = "news-msg ok";
-    $("newsEmail").value = "";
-  });
-
-  /* back to top */
-  var toTop = $("toTop");
-  window.addEventListener("scroll", function(){
-    toTop.classList.toggle("show", window.scrollY > 700);
-  }, { passive:true });
-  toTop.addEventListener("click", function(){ window.scrollTo({ top:0, behavior:"smooth" }); });
-})();
+const U=(id,w)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w||1600}&q=80`;
+const TRIPS=[
+ {id:1,name:"Hunza Valley",route:"Islamabad → Hunza → Skardu",cat:"Pakistan",days:5,price:65000,rating:4.9,img:U("photo-1503220317375-aaad61436b1b"),tag:"Best seller",inc:"Transport · 4 nights stay · Breakfast · Guide"},
+ {id:2,name:"Murree & Nathia Gali",route:"Islamabad → Murree → Nathia Gali",cat:"Pakistan",days:3,price:38000,rating:4.8,img:U("photo-1476514525535-07fb3b4ae5f1"),tag:"Weekend trip",inc:"Transport · 2 nights stay · Breakfast · Guide"},
+ {id:3,name:"Skardu Explorer",route:"Islamabad → Skardu → Shigar",cat:"Pakistan",days:6,price:145000,rating:4.9,img:U("photo-1506905925346-21bda4d32df4"),tag:"Adventure",inc:"Flights · 5 nights stay · Meals · Guide"},
+ {id:4,name:"Dubai City Escape",route:"Islamabad → Dubai",cat:"International",days:4,price:185000,rating:4.8,img:U("photo-1512453979798-5ea266f8880c"),tag:"City break",inc:"Flights · 3 nights hotel · Visa · Transfers"},
+ {id:5,name:"Istanbul Heritage",route:"Islamabad → Istanbul",cat:"International",days:6,price:245000,rating:4.9,img:U("photo-1524231757912-21f4fe3a7200"),tag:"Culture",inc:"Flights · 5 nights hotel · Visa · Guided tours"},
+ {id:6,name:"Maldives Island Resort",route:"Islamabad → Malé → Island resort",cat:"Honeymoon",days:5,price:320000,rating:5.0,img:U("photo-1507525428034-b723cf961d3e"),tag:"Honeymoon",inc:"Flights · 4 nights resort · Speedboat · Meals"},
+ {id:7,name:"Dubai + Maldives Duo",route:"Dubai → Maldives island resort",cat:"Honeymoon",days:8,price:465000,rating:5.0,img:U("photo-1514282401047-d79a71a590e8"),tag:"Honeymoon",inc:"Flights · 7 nights stays · Transfers · Meals"},
+ {id:8,name:"Bangkok & Pattaya",route:"Islamabad → Bangkok → Pattaya",cat:"International",days:5,price:165000,rating:4.7,img:U("photo-1508009603885-50cf7c579365"),tag:"Family favourite",inc:"Flights · 4 nights hotel · Visa · City tours"},
+ {id:9,name:"Northern Pakistan Grand Tour",route:"Hunza → Skardu → Naran",cat:"Pakistan",days:10,price:285000,rating:4.9,img:U("photo-1454496522488-7a8e488e8606"),tag:"Grand tour",inc:"Transport · 9 nights stay · Meals · Guide"}
+];
+const pkr=n=>"PKR "+n.toLocaleString("en-US");
+const grid=document.getElementById("tripGrid"),line=document.getElementById("resultsLine"),empty=document.getElementById("emptyState");
+let activeCat="all";
+function render(){
+  const q=(document.getElementById("q").value||"").toLowerCase().trim();
+  const cat=document.getElementById("catSel").value,bud=document.getElementById("budgetSel").value,maxDays=+document.getElementById("daysSel").value;
+  const list=TRIPS.filter(t=>(activeCat==="all"||t.cat===activeCat)&&(cat==="all"||t.cat===cat)
+    &&(!q||(t.name+" "+t.route+" "+t.cat).toLowerCase().includes(q))
+    &&(bud==="all"||(t.price>=+bud.split("-")[0]&&t.price<=+bud.split("-")[1]))
+    &&(maxDays===0||t.days<=maxDays));
+  grid.innerHTML=list.map(t=>`<article class="card">
+    <div class="card-photo"><img src="${t.img}" alt="${t.name}" loading="lazy"><span class="badge-dest">${t.cat}</span><span class="badge-days">${t.days} days</span><span class="card-price">${pkr(t.price)} <small>/ person</small></span></div>
+    <div class="card-body"><h3>${t.name}</h3><p class="route">📍 ${t.route}</p>
+    <div class="trip-meta"><span>🏷️ ${t.tag}</span><span>🍽️ ${t.inc.split("·")[0].trim()} included</span></div>
+    <div class="card-foot"><span class="rating"><span>★</span> ${t.rating.toFixed(1)} / 5</span>
+    <button type="button" class="btn btn-sun book-trip" data-id="${t.id}" style="min-height:44px;padding:10px 20px">Book Trip</button></div></div></article>`).join("");
+  line.innerHTML=`Showing <strong>${list.length}</strong> of ${TRIPS.length} trips`;
+  empty.classList.toggle("show",list.length===0);
+  grid.querySelectorAll(".book-trip").forEach(b=>b.addEventListener("click",()=>{
+    const t=TRIPS.find(x=>x.id===+b.dataset.id);
+    document.getElementById("fTrip").value=t.name+" — "+pkr(t.price)+" per person";
+    document.getElementById("book").scrollIntoView({behavior:"smooth"});
+    document.getElementById("fName").focus({preventScroll:true});
+  }));
+}
+document.getElementById("finderForm").addEventListener("submit",e=>{e.preventDefault();render();});
+function resetAll(){document.getElementById("finderForm").reset();activeCat="all";document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("active",c.dataset.cat==="all"));render();}
+document.getElementById("resetFinder").addEventListener("click",resetAll);
+document.getElementById("emptyReset").addEventListener("click",resetAll);
+document.querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{document.querySelectorAll(".chip").forEach(x=>x.classList.remove("active"));c.classList.add("active");activeCat=c.dataset.cat;render();}));
+/* trip selects */
+const tripOpts=TRIPS.map(t=>`<option>${t.name} — ${pkr(t.price)} per person</option>`).join("");
+document.getElementById("fTrip").innerHTML='<option value="">Select a trip</option>'+tripOpts;
+document.getElementById("tcTrip").innerHTML=TRIPS.map(t=>`<option value="${t.id}">${t.name} — ${pkr(t.price)} / person</option>`).join("");
+/* cost calculator */
+function calcTrip(){
+  const t=TRIPS.find(x=>x.id===+document.getElementById("tcTrip").value);
+  const adults=+document.getElementById("tcAdults").value,kids=+document.getElementById("tcKids").value,room=+document.getElementById("tcRoom").value;
+  document.getElementById("tcAdultsOut").textContent=adults;
+  document.getElementById("tcKidsOut").textContent=kids;
+  const adultCost=t.price*adults*room, kidCost=t.price*0.5*kids*room;
+  let discount=0; if(adults>=6) discount=(adultCost+kidCost)*0.10;
+  const total=Math.round(adultCost+kidCost-discount);
+  document.getElementById("tcTotal").textContent=pkr(total);
+  document.getElementById("tcPerPerson").textContent=pkr(Math.round(total/Math.max(adults+kids,1)))+" per person · "+t.name+", "+t.days+" days";
+  document.getElementById("tcAdultCost").textContent=pkr(Math.round(adultCost));
+  document.getElementById("tcKidCost").textContent=pkr(Math.round(kidCost));
+  document.getElementById("tcDiscount").textContent=discount?("− "+pkr(Math.round(discount))):"PKR 0";
+}
+["tcTrip","tcAdults","tcKids","tcRoom"].forEach(id=>document.getElementById(id).addEventListener("input",calcTrip));
+calcTrip();
+/* itinerary tabs */
+const ITINS={
+ hunza:{img:U("photo-1503220317375-aaad61436b1b"),days:[
+  ["Day 1","Islamabad → Naran","Depart early morning, stop at Babusar Top for photos, overnight in Naran."],
+  ["Day 2","Naran → Hunza","Drive the Karakoram Highway, visit Rakaposhi viewpoint, arrive in Karimabad by evening."],
+  ["Day 3","Karimabad & Altit","Baltit Fort, Altit Fort and the old town — then sunset from Eagle's Nest."],
+  ["Day 4","Attabad Lake & Passu","Boating on Attabad Lake, Passu Cones viewpoint and the Hussaini suspension bridge."],
+  ["Day 5","Hunza → Islamabad","Breakfast with a mountain view, then the scenic drive home."]]},
+ maldives:{img:U("photo-1507525428034-b723cf961d3e"),days:[
+  ["Day 1","Arrive in Malé","Speedboat transfer to your island resort, welcome drink and a sunset walk on the beach."],
+  ["Day 2","Snorkelling day","Guided house-reef snorkelling — turtles, rays and coral gardens right off the beach."],
+  ["Day 3","Sandbank picnic","A half-day trip to a private sandbank with lunch, swimming and drone photos."],
+  ["Day 4","Spa & sunset cruise","A slow day: spa in the morning, dolphin-watching sunset cruise in the evening."],
+  ["Day 5","Departure","One last swim, checkout, and the speedboat back to Malé for your flight home."]]},
+ dubai:{img:U("photo-1512453979798-5ea266f8880c"),days:[
+  ["Day 1","Arrive & Marina","Check in, evening walk at Dubai Marina and dinner with skyline views."],
+  ["Day 2","Old & new Dubai","Burj Khalifa at the top, Dubai Mall, then the abra boats and souks of old Deira."],
+  ["Day 3","Desert safari","Dune bashing, camel ride, BBQ dinner and a traditional show under the stars."],
+  ["Day 4","Beach & departure","A relaxed morning at JBR beach, last-minute shopping, then your flight home."]]}
+};
+const itinPanel=document.getElementById("itinPanel");
+function showItin(key){
+  const it=ITINS[key];
+  itinPanel.innerHTML=`<img src="${it.img}" alt="Itinerary preview" loading="lazy"><div class="itin-days">${it.days.map(d=>`<div class="itin-day"><span class="dnum">${d[0].replace("Day ","")}</span><div><h4>${d[1]}</h4><p>${d[2]}</p></div></div>`).join("")}</div>`;
+  document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.itin===key));
+}
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>showItin(b.dataset.itin)));
+showItin("hunza");
+/* booking form */
+document.getElementById("bookForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const name=document.getElementById("fName").value.trim(),phone=document.getElementById("fPhone").value.trim(),
+        trip=document.getElementById("fTrip").value,date=document.getElementById("fDate").value,trav=document.getElementById("fTravellers").value,
+        err=document.getElementById("formError");
+  const problems=[];if(!name)problems.push("your name");if(!phone)problems.push("a phone number");if(!trip)problems.push("a trip");if(!date)problems.push("a departure date");if(!trav)problems.push("the number of travellers");
+  if(problems.length){err.textContent="Please add "+problems.join(", ")+" before sending.";err.classList.add("show");return;}
+  err.classList.remove("show");
+  document.getElementById("confirmText").textContent=`Thanks, ${name}! Your booking request has been received — a travel expert will call ${phone} shortly to confirm availability.`;
+  document.getElementById("confirmSummary").innerHTML=[["Trip",trip],["Departure",date],["Travellers",trav],["Phone",phone]].map(r=>`<div><span>${r[0]}</span><strong>${r[1]}</strong></div>`).join("");
+  document.getElementById("bookForm").style.display="none";
+  document.getElementById("confirmBox").classList.add("show");
+});
+document.getElementById("bookAnother").addEventListener("click",()=>{
+  document.getElementById("bookForm").reset();document.getElementById("bookForm").style.display="";
+  document.getElementById("confirmBox").classList.remove("show");
+});
+/* newsletter */
+document.getElementById("newsForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const em=document.getElementById("newsEmail").value.trim(),msg=document.getElementById("newsMsg");
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){msg.textContent="Please enter a valid email address.";return;}
+  msg.textContent="You're subscribed — new departures and early-bird offers, first in your inbox!";
+  document.getElementById("newsEmail").value="";
+});
+/* mobile nav */
+const burger=document.getElementById("burger"),mnav=document.getElementById("mobileNav");
+burger.addEventListener("click",()=>{const open=mnav.classList.toggle("open");burger.setAttribute("aria-expanded",open);});
+mnav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mnav.classList.remove("open");burger.setAttribute("aria-expanded","false");}));
+render();
 </script>
-<a class="rws-wa" href="https://wa.me/923053702871?text=Hello%2C%20I%20saw%20the%20WanderLust%20Travels%20demo%20website%20and%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 5.9L4 29l8.3-1.5c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.2c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.9.9.9-4.8-.2-.4C5.4 17.9 5 16.5 5 15 5 9 9.9 4.8 16 4.8S27 9 27 15s-4.9 10.2-11 10.2zm6.2-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.2 1.5.2 2 .1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.7-.4z"/></svg></a>
 </body>
 </html>
